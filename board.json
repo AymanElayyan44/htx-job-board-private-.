@@ -1,9 +1,9 @@
 {
- "exported_at": "2026-12-20T04:17:50-06:00",
+ "exported_at": "2026-12-23T07:42:53-06:00",
  "source": "HTX Shop WIP Board — https://claude.ai/artifact/M6atqTAvTft5vTgpGfx18r (collection vehicles)",
  "count": 67,
- "open": 23,
- "open_balance": 56567.52,
+ "open": 17,
+ "open_balance": 40435.71,
  "vehicles": [
   {
    "adjuster": "TBD",
@@ -73,93 +73,6 @@
    "id": "Fusion-2013-Winfrey",
    "version": 4,
    "updatedAt": "2026-12-03T15:10:23.017018Z"
-  },
-  {
-   "adjuster": "State Farm Claims (855) 341-8184; ClaimXperience task 5424657; 'Diane' (844) 933-0892 set it up 12/03",
-   "bal": 5237.29,
-   "carrier": "State Farm (assignment received 12/07)",
-   "claim": "53-0Z1Z-47302",
-   "date": "2026-12-01",
-   "due": "DEADLINE Thu 12/10/2026 — State Farm 'Request For additional Information' 12/07 8:59 AM + REMINDER 12/08 9:00 AM (claim 53-0Z1Z-47302, 2025 Cadillac XT6, owner 'Shapha Stephens' — forms say Zackery Stephen): upload 4 corners, point of impact, part / labor support photos, VIN plate, mileage, interior, plate, labels, shop estimate if any at https://statefarmauto.claimxperience.com/external/task/5424657/5cRz4r (no ZIP / cloud links). Assignment expires three business days after 12/07. Nothing uploaded; no photos, no full VIN on file.",
-   "fees": {
-    "adj": 0,
-    "cardPct": 0,
-    "flat": "",
-    "intake": "2026-12-01",
-    "lines": [
-     {
-      "a": 734.5,
-      "n": "Tow",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 295,
-      "n": "Preservation",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 175,
-      "n": "Car Cover / Tarp",
-      "on": true,
-      "t": 1
-     },
-     {
-      "a": 185,
-      "n": "Pre-Scan",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 550,
-      "n": "Tear-Down",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Blueprint",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Admin",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 200,
-      "n": "Clean-Up",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 150,
-      "n": "Lot Fee",
-      "on": true,
-      "t": 0
-     }
-    ],
-    "rate": 110,
-    "through": "2026-12-18"
-   },
-   "make": "Cadillac",
-   "model": "XT6",
-   "next": "Adam: shoot RF corner, VIN label on the driver door post (full 17-char VIN), license plate, interior, labels. Then upload the 7 photos + new ones + HTX_Intake_Stephen_RO-20261201-001.pdf at the ClaimXperience link before Thu 12/10/2026; attach the HTX estimate if written. Confirm with Zackery (713) 281-3586 who 'Shapha Stephens' is. Re-key row to the VIN.",
-   "notes": "12/08 9:45 AM Vehicle Intake Record PDF built (4 pages, P-1 to P-7 from the 7 photos on this row). Mileage 81,689 (P-7), Black, 350T badge, rear impact. Missing photos: RF corner, VIN plate, license plate, interior, labels. Nothing uploaded to State Farm yet.\n12/08 9:00 AM State Farm REMINDER (no-reply@xactware.com): same request, same link; nothing received yet.\n12/07 8:59 AM State Farm assignment (no-reply@xactware.com): claim 53-0Z1Z-47302, 2025 Cadillac XT6, owner 'Shapha Stephens'; photo + estimate upload via ClaimXperience; expires in three business days (Thu 12/10). State Farm Claims (855) 341-8184.\n12/03 12:40 PM State Farm 'Diane' (844) 933-0892 → Adam: 2025 Cadillac XT6 towed to HTX; assignment for inspection at HTX being set up.\n12/02 10:08 AM Vehicle Intake Form (Jotform 6720368620415697412) dated 12/02: Zackery Stephen, (713) 281-3586, 'Cadillac', VIN 'Sz133064'. No carrier / claim / photos.\nAuthorization Form signed 12/01/2026 (Jotform 6719162305415848130). zstephit@gmail.com. 29850 Longleaf Grove Ln, Fulshear TX 77441. Car file cars/TBD-Cadillac-Stephen.md.",
-   "owner": "Zackery Stephen — (713) 281-3586",
-   "rate": 110,
-   "ro": "RO-20261201-001",
-   "status": "Intake",
-   "through": "2026-12-18",
-   "updated": "2026-12-18T09:40:00-06:00",
-   "vin": "",
-   "year": "2025",
-   "id": "Cadillac-Stephen-in20261201",
-   "version": 10,
-   "updatedAt": "2026-12-18T16:05:35.593791Z"
   },
   {
    "adjuster": "",
@@ -319,6 +232,94 @@
    "updatedAt": "2026-10-18T17:56:28.881167Z"
   },
   {
+   "adjuster": "TBD — no adjuster contact as of 12/20",
+   "bal": 14048.84,
+   "carrier": "Quantum MGA, claims@QuantumMGA.com, (855) 935-1233 (first-party; owner's 12/20 note: Berkshire Hathaway; crash report: Redpoint policy QAZ0000541-00); third party Titan/Home State County Mutual (70/30 only)",
+   "claim": "CTX226026640 (filed 10/28/2026); earlier # 2026-103979 (10/07 call)",
+   "date": "2026-09-20",
+   "dol": "2026-09-20",
+   "due": "SENT 12/20 10:35 AM: notification email to claims@QuantumMGA.com (no charges stated) — vehicle here since 09/20, no adjuster contact, assign + schedule inspection. INV-20261220-001 R1 $14,048.84 thru 12/20 built, NOT sent; +$119.08/day.",
+   "fees": {
+    "adj": 0,
+    "cardPct": 0,
+    "flat": "",
+    "intake": "2026-09-20",
+    "lines": [
+     {
+      "a": 734.5,
+      "n": "Tow",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 295,
+      "n": "Preservation",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 175,
+      "n": "Car Cover / Tarp",
+      "on": true,
+      "t": 1
+     },
+     {
+      "a": 185,
+      "n": "Pre-Scan",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 550,
+      "n": "Tear-Down",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Blueprint",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Admin",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 200,
+      "n": "Clean-Up",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 150,
+      "n": "Lot Fee",
+      "on": true,
+      "t": 0
+     }
+    ],
+    "rate": 110,
+    "through": "2026-12-20"
+   },
+   "make": "Dodge",
+   "model": "Charger",
+   "next": "Wait for Quantum MGA's reply on CTX226026640. If nothing by Wed 12/23, call (855) 935-1233 for a supervisor. When they ask for charges, send INV-20261220-001 reissued through that date. Get lienholder from John.",
+   "notes": "12/20/2026 10:15 AM — Owner: carrier on CTX226026640 is Quantum MGA (claims@QuantumMGA.com); nothing heard in 92 days. Urgent follow-up email drafted with file notes; INV-20261220-001 R1 $14,048.84 thru 12/20 built. Status → Total Loss (charges file). RO-20260920-001 assigned.\n12/20/2026 — Berkshire Hathaway\n11/06 11:57 AM CST Angela Roberts called (Sona) to speak to someone about the Charger, callback promised; 12:07 PM John called — Angela at the gate to get property out of the car, Adam opened the gate. 10/30 HTX entered Vehicle Intake Form (Jotform submission 6691926796027193380) for John Hannible, date 09/20/2026, claim CTX226026640. 10/28 John filed on the owner's own policy because third party (Home State) only accepted 70/30; Adam to email carrier w/ photos. Crash report 2609-07734: DOL 09/20/2026, Fry Rd @ Saums Rd, plate WSF6490, front distributed, towed by Armor #447. Car file: cars/2021-Charger-643026.md.",
+   "owner": "Angela Roberts (346) 564-5075; contact John Hannibal (husband) (281) 640-6552, hanniblejohn6@gmail.com",
+   "rate": 110,
+   "ro": "RO-20260920-001",
+   "status": "Total Loss",
+   "through": "2026-12-20",
+   "updated": "2026-12-20T10:35:00-06:00",
+   "vin": "2C3CDXBG6MH643026",
+   "year": "2021",
+   "id": "2C3CDXBG6MH643026",
+   "version": 11,
+   "updatedAt": "2026-12-20T16:33:57.777257Z"
+  },
+  {
    "adjuster": "",
    "bal": 0,
    "carrier": "Owner: liability only. Third party's policy reported not active at time of accident (10/30).",
@@ -357,13 +358,37 @@
    "rate": 50,
    "ro": "RO-20261026-001",
    "status": "Total Loss",
+   "stop": "2026-12-06",
    "through": "2026-12-06",
    "updated": "2026-12-10T15:02:00Z",
    "vin": "JHMGE8H59BC022500",
    "year": "2011",
    "id": "JHMGE8H59BC022500",
-   "version": 17,
-   "updatedAt": "2026-12-10T15:11:13.435897Z"
+   "version": 18,
+   "updatedAt": "2026-12-23T01:24:14.414125Z"
+  },
+  {
+   "adjuster": "TBD",
+   "bal": 0,
+   "carrier": "None — liability only, owner at fault (self-pay)",
+   "claim": "n/a (owner has a case #, not given)",
+   "date": "2026-11-14",
+   "due": "Owner-pay: tow driver's drop fee only (amount TBD) — no P&H per Adam 11/16",
+   "make": "Ford",
+   "model": "Focus",
+   "next": "This car is being abandoned as well — no insurance (owner 11/29).",
+   "notes": "11/17 Arturo called 3x (Sona): status/inspection, price, pickup procedure; gave case # '1808413000' (unverified). Sona promised callback each time; none seen. 11/16 Adam: liability only, at fault; no daily P&H — drop fee only (TBD); Adam's read: total; sell as-is (~$1,200–1,500) or fix at cost ~$3K; Arturo wants to sell; Adam to text buyers photos. ~150k mi, front clip, no airbags, engine OK. Car file cars/2016-Focus-351930.md.",
+   "owner": "Arturo Berrocal — (346) 658-8668 / (346) 758-7939",
+   "rate": 0,
+   "ro": "RO-20261114-001",
+   "status": "Total Loss",
+   "through": "",
+   "updated": "2026-12-23T01:25:38.430Z",
+   "vin": "1FADP3K26GL351930",
+   "year": "2016",
+   "id": "1FADP3K26GL351930",
+   "version": 9,
+   "updatedAt": "2026-12-23T01:25:38.595559Z"
   },
   {
    "adjuster": "State Farm TL desk 'Denario' (855) 231-1590 — statefarmclaims@statefarm.com",
@@ -387,182 +412,6 @@
    "id": "WP0CA2A92HS142644",
    "version": 3,
    "updatedAt": "2026-12-09T00:50:49.90181Z"
-  },
-  {
-   "adjuster": "Progressive — Lynette (806) 412-4075 (texted 12/01)",
-   "bal": 5110.08,
-   "carrier": "Progressive (third party's carrier) — assigned to IAA (callers (802) 252-0183, 12/11); IAA stock TBD",
-   "claim": "26-743103486 (texted by Denese 12/01 as '26743103486'); CONFLICT: HPD card read '977286 87' — texted number stands until Progressive confirms",
-   "date": "2026-11-28",
-   "due": "NOT RELEASED. INV-20261208-001 R3 $5,110.08 thru 12/18 (21 d; R2 stack: no tarp, no Blueprint, Admin $495) built 12/18, NOT SENT; +$119.08/day. Denese: do NOT release to IAA until Progressive's settlement is in writing; wants Adam's valuation. Belongings visit was set for Wed 12/16 — confirm she came.",
-   "email": "denese.roberson28@gmail.com",
-   "fees": {
-    "adj": 0,
-    "cardPct": 0,
-    "flat": "",
-    "intake": "2026-11-28",
-    "lines": [
-     {
-      "a": 734.5,
-      "n": "Tow",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 295,
-      "n": "Preservation",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 175,
-      "n": "Car Cover / Tarp",
-      "on": false,
-      "t": 1
-     },
-     {
-      "a": 185,
-      "n": "Pre-Scan",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 550,
-      "n": "Tear-Down",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Blueprint",
-      "on": false,
-      "t": 0
-     },
-     {
-      "a": 495,
-      "n": "Admin",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 200,
-      "n": "Clean-Up",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 150,
-      "n": "Lot Fee",
-      "on": true,
-      "t": 0
-     }
-    ],
-    "rate": 110,
-    "through": "2026-12-18"
-   },
-   "make": "Hyundai",
-   "model": "Elantra",
-   "next": "Adam: Denese on the lot WEDNESDAY 12/16 morning (not Monday) — belongings + have the valuation (73,430 mi) ready before she releases. Hold IAA until she releases; then send Progressive / IAA the charges through the pickup date (Lynette (806) 412-4075, IAA (802) 252-0183).",
-   "notes": "12/14 8:31 AM Denese (214) 404-5624 text: 'This is Denese with the black Hyundai Elantra. I will be stopping by Wednesday morning to get the belongings from the vehicle. I should have transportation by then.' Monday visit off → Wed 12/16. 12/14 9:02 AM sweep: thru 12/14 $4,633.78 / 12/16 $4,871.93 computed in code.\n12/12 9:02 AM sweep: IAA's two pickup calls and Denese's two calls logged; not released; Monday belongings + valuation; thru 12/12 $4,395.63 computed in code.\n12/11 3:43 PM Denese (214) 404-5624 → Adam's line (211 s): won't make it before close; coming Monday first thing; wants the vehicle valuation report — Jasmine: Adam will appraise vs market value and provide paperwork if the offer is short; don't release to IAA until the pay amount is in writing. 3:36 PM Denese → Jasmine (103 s): closing time? coming from Katy for belongings ('the black one'); trunk may not open.\n12/11 3:31 PM IAA Irene (802) 252-0183 for Progressive → Jasmine (108 s): is the Elantra released and ready? Jasmine: no verbal release yet; customer must release; Irene to coordinate with the owner and call back.\n12/11 9:14 AM IAA Mara (802) 252-0183 → Jasmine (152 s): Elantra for Denise Roberson registered for pickup? Jasmine: no verbal release confirmed; callback 1 PM.\n12/08 9:43–9:50 AM fee selections set; INV-20261208-001 R1 $4,403.76 → R2 $3,919.33. Not sent.\n12/04 4:09 PM Denese → Adam (8 s): dropped.\n12/01 texts: claim 26743103486; adjuster Lynette 806-412-4075. 12/01 10:58 AM Denese ↔ Adam (157 s). 12/01 HPD card photo: Progressive 977286 87; NC 44942544 (accident report # 2611-10618).\n11/30 Vehicle Intake Form dated 11/30 — CONFLICT with 11/28 authorization. 11/29 lot photos (5): VIN label matches, odometer 73,430, TX plate PKS-1320, rear impact. Opened 11/29 from the 11/28 Jotform Authorization Form. Car file cars/2021-Elantra-007471.md.",
-   "owner": "Denese Roberson",
-   "phone": "(214) 404-5624",
-   "rate": 110,
-   "ro": "RO-20261128-001",
-   "status": "Total Loss",
-   "through": "2026-12-18",
-   "updated": "2026-12-18T10:40:00-06:00",
-   "vin": "5NPLS4AG2MH007471",
-   "year": "2021",
-   "id": "5NPLS4AG2MH007471",
-   "version": 14,
-   "updatedAt": "2026-12-18T16:42:41.621395Z"
-  },
-  {
-   "adjuster": "Timothy Gammon (704) 972-3221, fax (866) 447-4293, claims@claims.allstate.com (Conversation IDs FR369f2ffb1c014f charges; FR6a1465859efe42 Storage Team request 12/11)",
-   "bal": 4809.7,
-   "carrier": "Allstate",
-   "claim": "0845745751",
-   "date": "2026-12-03",
-   "due": "INV-20261208-003 R4 $4,809.70 thru 12/18 (16 d, no tarp) built 12/18, NOT SENT; +$119.08/day. Allstate holds R2 $3,618.95 (thru 12/08). Storage Team 12/11 (Gammon, FR6a1465859efe42) still needs: signed repair authorization, tow bill, pre-scan copy, support for charges — none on file. If no pre-scan was run, drop $185 ($4,624.70). No VIN / forms / owner contact.",
-   "fees": {
-    "adj": 0,
-    "cardPct": 0,
-    "flat": "",
-    "intake": "2026-12-03",
-    "lines": [
-     {
-      "a": 734.5,
-      "n": "Tow",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 295,
-      "n": "Preservation",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 175,
-      "n": "Car Cover / Tarp",
-      "on": false,
-      "t": 1
-     },
-     {
-      "a": 185,
-      "n": "Pre-Scan",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 550,
-      "n": "Tear-Down",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Blueprint",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Admin",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 200,
-      "n": "Clean-Up",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 150,
-      "n": "Lot Fee",
-      "on": true,
-      "t": 0
-     }
-    ],
-    "rate": 110,
-    "through": "2026-12-18"
-   },
-   "make": "Mitsubishi",
-   "model": "Mirage G4",
-   "next": "Adam: get Darlene's signed authorization, the MoTow tow bill (real tow date / pickup location) and the actual pre-scan report from the scan tool. If no pre-scan was run, drop the $185 line. Then reply on Allstate's 12/11 thread with those + INV-20261208-003 R3 and the charge-support page. VIN needed.",
-   "notes": "12/15/2026 — INV-20261208-003 R3 built: $4,452.48 thru 12/15 (13 d × $110 = $1,430.00 T; tax $117.98; non-taxable $2,904.50), with a support-for-charges page. Not sent. Still missing for Allstate: signed authorization, tow bill, pre-scan. Reply drafted in chat.\n12/12 9:02 AM sweep: Allstate's 12/11 information request logged; none of the four items on file; thru 12/12 $4,095.25 computed in code.\n12/11 9:56 PM Allstate (Timothy Gammon) 'Allstate claim: 000845745751': Storage Team needs signed repair authorization, tow bill, pre-scan copy, support for charges. Conversation ID FR6a1465859efe42.\n12/08 11:11 AM HTX → claims@claims.allstate.com: INV-20261208-003 R2 $3,618.95 thru 12/08 attached ('See attached').\n12/08 Owner: total loss, invoice. Row and car file cars/2022-MirageG4-Reyes.md opened; no forms, VIN or photos on file. R1 $3,808.39 → R2 $3,618.95 (no tarp).\n12/07 4:55 PM Allstate 'Email for charges' — Timothy Gammon. Virtual Assist done 12/07 (Tim (704) 972-3221; 'Vasudha' (234) 269-3091).\n12/03 1:03 PM Allstate Virtual Assist email: claim 000845745751, DARLENE REYES, 2022 Mitsubishi Mirage G4.",
-   "owner": "Darlene Reyes — phone TBD",
-   "rate": 110,
-   "ro": "RO-20261203-001",
-   "status": "Total Loss",
-   "through": "2026-12-18",
-   "updated": "2026-12-18T10:45:00-06:00",
-   "vin": "",
-   "year": "2022",
-   "id": "MirageG4-2022-Reyes",
-   "version": 9,
-   "updatedAt": "2026-12-18T18:36:38.091741Z"
   },
   {
    "adjuster": "",
@@ -611,29 +460,6 @@
    "updatedAt": "2026-11-26T21:34:25.139944Z"
   },
   {
-   "adjuster": "",
-   "bal": 0,
-   "carrier": "Redpoint Insurance (policy QAZ0000541-00); third party Titan/Home State County Mutual",
-   "claim": "First-party claim CTX226026640 filed by John 10/28/2026 (claims line 855-935-1233, carrier name TBD — Redpoint per crash report); earlier # 2026-103979 (10/07 call)",
-   "date": "2026-09-20",
-   "due": "",
-   "make": "Dodge",
-   "model": "Charger",
-   "next": "Adam: identify the carrier on CTX226026640 (855-935-1233; Redpoint policy QAZ0000541-00 per crash report), email them photos + charges/inspection request, get adjuster. Ask John for lienholder (~$9k owed). Callback promised to Angela 11/06 (346) 564-5075 — confirm she got her belongings. Review valuation report when John sends it.",
-   "notes": "11/06 11:57 AM CST Angela Roberts called (Sona) to speak to someone about the Charger, callback promised; 12:07 PM John called — Angela at the gate to get property out of the car, Adam opened the gate. 10/30 HTX entered Vehicle Intake Form (Jotform submission 6691926796027193380) for John Hannible, date 09/20/2026, claim CTX226026640. 10/28 John filed on the owner's own policy because third party (Home State) only accepted 70/30; Adam to email carrier w/ photos. Crash report 2609-07734: DOL 09/20/2026, Fry Rd @ Saums Rd, plate WSF6490, front distributed, towed by Armor #447. Car file: cars/2021-Charger-643026.md.",
-   "owner": "Angela Roberts (346) 564-5075; contact John Hannibal (husband) (281) 640-6552, hanniblejohn6@gmail.com",
-   "rate": 0,
-   "ro": "",
-   "status": "Awaiting Pickup",
-   "through": "",
-   "updated": "2026-11-07T15:05:00Z",
-   "vin": "2C3CDXBG6MH643026",
-   "year": "2021",
-   "id": "2C3CDXBG6MH643026",
-   "version": 7,
-   "updatedAt": "2026-11-07T15:07:59.011434Z"
-  },
-  {
    "adjuster": "Allstate: Jasmine Felder (972) 929-9542, claims@claims.allstate.com; release office 'Zena' (234) 269-3429 (charges 12/02; release status 12/07)",
    "bal": 12619.94,
    "carrier": "Allstate — Copart lot 78682066",
@@ -658,18 +484,17 @@
    "updatedAt": "2026-12-18T16:05:35.572278Z"
   },
   {
-   "adjuster": "Progressive 'James' (682) 999-3529 — no email; field appraiser 'Alan' (346) 292-6942; IAA Release Specialist William Visnosky (866) 339-8349, william.visnosky@iaai.com, cc AshlandReleaseCenter@IAAI.com",
-   "bal": 7714.16,
-   "carrier": "Progressive — IAA stock 46804766 (assigned 12/05)",
-   "claim": "26-359812461 (intake form 10/30; confirmed by IAA 12/09)",
-   "date": "2026-10-30",
-   "dol": "2026-10-28",
-   "due": "PICKUP 12/11 NOT CONFIRMED. Negotiated $7,714.16 (INV-20261211-001 R1, thru 12/11, −$500) stands if IAA took it 12/11; IAA/driver carried $7,714.66 (R0). If still on the lot: full stack thru 12/18 (50 d) $9,047.69, or $8,547.69 with the $500 off; +$119.08/day. Cash or card +5%, no checks.",
+   "adjuster": "State Farm: Janie Twardowski janie.twardowski.pk48@statefarm.com (12/14 invoice email); State Farm Claims (855) 341-8184; ClaimXperience task 5424657; 'Diane' (844) 933-0892; Enterprise 'Sarah' (945) 425-7111 (rental, callback 12/28)",
+   "bal": 4660.08,
+   "carrier": "State Farm (assignment received 12/07)",
+   "claim": "53-0Z1Z-47302",
+   "date": "2026-12-01",
+   "due": "TOTAL LOSS — revised charges $4,660.08 sent to statefarmclaims@statefarm.com 12/23 (replaces R1 $4,760.99). Accommodation: Lot Fee, Blueprint and Tarp waived; Tear-Down $350; daily charges stopped 12/21. No salvage assignment / pickup / payment on file.",
    "fees": {
-    "adj": 499.5,
+    "adj": 0,
     "cardPct": 0,
     "flat": "",
-    "intake": "2026-10-30",
+    "intake": "2026-12-01",
     "lines": [
      {
       "a": 734.5,
@@ -686,7 +511,7 @@
      {
       "a": 175,
       "n": "Car Cover / Tarp",
-      "on": true,
+      "on": false,
       "t": 1
      },
      {
@@ -696,7 +521,7 @@
       "t": 0
      },
      {
-      "a": 550,
+      "a": 350,
       "n": "Tear-Down",
       "on": true,
       "t": 0
@@ -704,7 +529,7 @@
      {
       "a": 395,
       "n": "Blueprint",
-      "on": true,
+      "on": false,
       "t": 0
      },
      {
@@ -722,250 +547,30 @@
      {
       "a": 150,
       "n": "Lot Fee",
-      "on": true,
+      "on": false,
       "t": 0
      }
     ],
     "rate": 110,
-    "through": "2026-12-11"
+    "stop": "2026-12-21",
+    "through": "2026-12-21"
    },
    "make": "Cadillac",
-   "model": "Escalade",
-   "next": "Adam: did IAA take it 12/11? Record what was collected ($7,714.66 / $7,714.16, cash or card) and tap Picked up. If still on the lot, give IAA (802) 252-0183 / Visnosky the Monday figure $8,071.39 thru 12/14 and send them R1. Confirm owner name (Jose Reyes vs Lopez Montalvo). Auth form, photos, plate / mileage.",
-   "notes": "12/12 9:02 AM sweep: 12/11 negotiation, IAA scheduling, driver calls and the R0/R1 sends logged; totals verified in code; pickup unconfirmed; Sona gave the driver the wrong office number (832) 497-6621 when he asked about payment.\n12/11 1:09 PM Adam → Jasmine: INV-20261211-001 R0 $7,714.66 (adj −$499.50). 1:20 PM + 1:22 PM: R1 $7,714.16 (adj −$500.00). RO-20261030-001, 43 d, 'cash only'. Not sent to IAA.\n12/11 12:10 PM IAA Transportation Anthony (832) 312-6604 → Adam (49 s): has the total $7,714.66 — Adam: correct; ~1 hour out. 12:07 PM Anthony → Sona (129 s): stock 46804766, asked cash only?; Sona gave (832) 497-6621 (wrong).\n12/11 10:49 AM IAA Leticia (802) 252-0183 + Progressive James → Jasmine (113 s): negotiated amount $7,714.66 confirmed, today only; Monday adds days ($110/d + 8.25%); cash preferred, card +5%; pickup 9–3; keys + receipt to driver.\n12/11 10:38 AM Progressive James (682) 999-3529 → Jasmine (164 s): Escalade for 'Sylvia Lopez Montalvo', VIN …4333; IAA gave him ~$8,000, can it be lowered? Jasmine: max $500 off; $8,214.16 now → $7,714.16 if picked up today; James to get supervisor OK and authorize IAA.\n12/11 9:14 AM IAA Mara (802) 252-0183 → Jasmine (152 s): Escalade ready? adjuster will call to negotiate; callback 1 PM.\n12/11 9:02 AM sweep: 12/10 send to IAA verified; status → Awaiting Pickup.\n12/10 9:44 AM HTX → IAA 'See attached' — INV-20261210-001 R0 $8,095.09 through 12/10, +$119.08/day.\n12/09 12:38 PM IAA Pick Up Information Required — stock 46804766, claim 26-359812461, DOL 10/28/2026, assignment 12/05, owner 'Lopez-montalvo Lopez-montalvo', est. pickup 12/09; William Visnosky (866) 339-8349.\n12/04 10:25 AM Progressive Alan (346) 292-6942 → Jasmine: re-inspection done. 12/03 4:15 PM Alan → Adam: needs more documentation. 12/02 Progressive inspected on site.\n11/18 10:13 AM Progressive 'James' (682) 999-3529 (Sona): claim 26-359812461. Intake form 10/30; no authorization, no photos. Not the 2019 Escalade / Luke. Car file cars/2024-Escalade-334333.md.",
-   "owner": "Jose Reyes — (832) 286-6454",
+   "model": "XT6",
+   "next": "Wait on State Farm Claims for pickup date and payment ($4,660.08 revised charges sent 12/23). Collect at release, cash or card, no checks. Full VIN needed. Enterprise calls back 12/28.",
+   "notes": "12/08 9:45 AM Vehicle Intake Record PDF built (4 pages, P-1 to P-7 from the 7 photos on this row). Mileage 81,689 (P-7), Black, 350T badge, rear impact. Missing photos: RF corner, VIN plate, license plate, interior, labels. Nothing uploaded to State Farm yet.\n12/08 9:00 AM State Farm REMINDER (no-reply@xactware.com): same request, same link; nothing received yet.\n12/07 8:59 AM State Farm assignment (no-reply@xactware.com): claim 53-0Z1Z-47302, 2025 Cadillac XT6, owner 'Shapha Stephens'; photo + estimate upload via ClaimXperience; expires in three business days (Thu 12/10). State Farm Claims (855) 341-8184.\n12/03 12:40 PM State Farm 'Diane' (844) 933-0892 → Adam: 2025 Cadillac XT6 towed to HTX; assignment for inspection at HTX being set up.\n12/02 10:08 AM Vehicle Intake Form (Jotform 6720368620415697412) dated 12/02: Zackery Stephen, (713) 281-3586, 'Cadillac', VIN 'Sz133064'. No carrier / claim / photos.\nAuthorization Form signed 12/01/2026 (Jotform 6719162305415848130). zstephit@gmail.com. 29850 Longleaf Grove Ln, Fulshear TX 77441. Car file cars/TBD-Cadillac-Stephen.md.",
+   "owner": "Zackery Stephen — (713) 281-3586",
    "rate": 110,
-   "ro": "RO-20261030-001",
+   "ro": "RO-20261201-001",
    "status": "Awaiting Pickup",
-   "through": "2026-12-11",
-   "updated": "2026-12-18T09:40:00-06:00",
-   "vin": "1GYS3AKL7RR334333",
-   "year": "2024",
-   "id": "1GYS3AKL7RR334333",
-   "version": 13,
-   "updatedAt": "2026-12-18T16:05:35.637774Z"
-  },
-  {
-   "adjuster": "TBD",
-   "bal": 0,
-   "carrier": "None — liability only, owner at fault (self-pay)",
-   "claim": "n/a (owner has a case #, not given)",
-   "date": "2026-11-14",
-   "due": "Owner-pay: tow driver's drop fee only (amount TBD) — no P&H per Adam 11/16",
-   "make": "Ford",
-   "model": "Focus",
-   "next": "This car is being abandoned as well — no insurance (owner 11/29).",
-   "notes": "11/17 Arturo called 3x (Sona): status/inspection, price, pickup procedure; gave case # '1808413000' (unverified). Sona promised callback each time; none seen. 11/16 Adam: liability only, at fault; no daily P&H — drop fee only (TBD); Adam's read: total; sell as-is (~$1,200–1,500) or fix at cost ~$3K; Arturo wants to sell; Adam to text buyers photos. ~150k mi, front clip, no airbags, engine OK. Car file cars/2016-Focus-351930.md.",
-   "owner": "Arturo Berrocal — (346) 658-8668 / (346) 758-7939",
-   "rate": 0,
-   "ro": "RO-20261114-001",
-   "status": "Awaiting Pickup",
-   "through": "",
-   "updated": "2026-12-18T09:40:00-06:00",
-   "vin": "1FADP3K26GL351930",
-   "year": "2016",
-   "id": "1FADP3K26GL351930",
-   "version": 8,
-   "updatedAt": "2026-12-18T16:05:35.612448Z"
-  },
-  {
-   "adjuster": "State Farm 'Shontay' — TL desk (855) 231-1590 / statefarmclaims@statefarm.com (claim # in subject); IAA Gilbert Arig (866) 339-8349, gilbert.arig@iaai.com, cc AshlandReleaseCenter@IAAI.com (Jocelme Namias); IAA charges callers (802) 252-0183 (Gilbert, Prince, Leanne, Sheila — sheilaann.molina@iaa.com bounces)",
-   "bal": 4669.5,
-   "carrier": "State Farm — IAA stock 46758117 (assigned 12/01)",
-   "claim": "53-0Z1Z-165 (IAA: 530Z1Z165)",
-   "date": "2026-11-29",
-   "dol": "2026-11-29",
-   "due": "PICKUP 12/10 NOT CONFIRMED. Agreed figure $4,669.50 (INV-20261210-002 R2, thru 12/10) stands if the IAA driver took it 12/10 with cash. If still on the lot: full stack thru 12/18 (20 d) = $5,475.44; +$119.08/day. Record paid / cash / amount and set Released.",
-   "make": "Chevrolet",
-   "model": "Malibu",
-   "next": "Adam: confirm the Malibu left with the IAA driver 12/10 evening and the cash collected ($4,569.50 per the call / $4,669.50 per R2) — record paid / cash / amount and set Released; reissue R2 at the collected figure if different. Tell Caera (737) 224-3592. Confirm 'Ron Smith' with State Farm.",
-   "notes": "12/10 5:24 PM IAA driver (713) 429-3771 → Sona (29 s): on the way to pick up the car. Texts 5:25 PM 'On the way', 5:28 PM 'To u' / '5 min'. Outcome not recorded.\n12/10 5:50 PM owner (another chat): INV-20261210-002 R1 $4,522.84 → R2 $4,669.50 (Tear-Down +100, Admin +46.66). Not sent.\n12/10 2:41 PM driver → Sona (hours); 2:42 PM Adam → driver (46 s): has the cash; Adam can be there until ~5–6 PM; driver doing HTX last.\n12/10 2:24 PM IAA driver (713) 429-3771 → Adam (143 s): picking up the 2015 Chevrolet, 'Ron Smith', paying cash; Adam: $4,522; driver: IAA gave him $4,669.50; Adam: keep $100, bring it.\n12/10 9:41 AM HTX 'Claim 530Z1Z165 Pick Up Information Required…' to statefarmclaims@statefarm.com + gilbert.arig@iaai.com cc Ashland: 12/07 breakdown re-forwarded ($4,165.61 thru 12/07, +$119.08/day). (9:37 AM first attempt went out blank.)\n12/10 9:33 AM State Farm Shontay (855) 231-1590 → Adam (265 s, recorded): IAA asking approval of a lump sum; needs the breakdown; could not find the 12/07 email; claim 53-0Z1Z-165 confirmed; Adam re-sending now.\n12/07 1:07 PM IAA Ashland Release Center (Jocelme Namias): 'Thank you.'\n12/07 10:17 AM HTX reply-all on the IAA thread (Gilbert Arig, Ashland): 'Vehicle is released' + stack 11/29–12/07 (9 d) $4,165.61, +$119.08/day.\n12/07 9:15 AM HTX '2015 Chevy Malibu' breakdown to Sheilaann.molina@iaa.com — undeliverable.\n12/07 9:07 AM IAA 'Sheila' (802) 252-0183 ↔ Adam (544 s): released? Adam: yes; breakdown needed; Adam to email it.\n12/07 8:57 AM State Farm adjuster 'Shontay' (855) 231-1590 → Sona (116 s): RELEASE, claim 53-0Z1Z-165; email charges to statefarmclaims@statefarm.com with the claim # in the subject.\n12/04 3:22 PM IAA 'Leanne' → Jasmine: released? not yet, no verbal.\n12/04 10:18 AM Caera → Jasmine (309 s): SF told her to tell HTX they're coming; claim 53-0Z1Z-165; policy address 15058 Puttle Ln, Iola, TX 77861.\n12/03 4:03 PM IAA 'Prince' → Junior: not released, verbal needed. 12/02 IAA Gilbert → Jasmine: not released. 12/02 9:03 AM IAA 'Pick Up Information Required' stock 46758117, SF claim 530Z1Z165, DOL 11/29, owner RON SMITH.\n12/01 Adam ↔ Caera: hold for valuation; lien above value. 11/29 opened from the signed paper Work Authorization; key on hand. Car file cars/2015-Malibu-Lerner.md.",
-   "owner": "Caera Lerner — (737) 224-3592",
-   "rate": 110,
-   "ro": "RO-20261129-001",
-   "status": "Awaiting Pickup",
-   "through": "2026-12-10",
-   "updated": "2026-12-18T09:40:00-06:00",
-   "vin": "1G11D5SL8FF341402",
-   "year": "2015",
-   "id": "1G11D5SL8FF341402",
-   "version": 12,
-   "updatedAt": "2026-12-18T16:05:35.623288Z"
-  },
-  {
-   "adjuster": "TBD — claims@claims.allstate.com; Copart Call For Release desk (972) 627-4978",
-   "bal": 4300,
-   "carrier": "Allstate — Copart lot 80454626 (assigned 12/07)",
-   "claim": "000844484634-01-D",
-   "date": "2026-11-29",
-   "due": "PICKUP 12/09 NOT CONFIRMED. Owner released for $4,300.00 total (INV-20261208-002 R2: $4,000 + $100 processing + $200 card — split to confirm). Copart driver 12/09 had a check (refused), then a card. If still on the lot: full stack thru 12/18 (20 d) = $5,475.44; +$119.08/day.",
-   "fees": {
-    "adj": 0,
-    "cardPct": 0,
-    "flat": "",
-    "intake": "2026-11-29",
-    "lines": [
-     {
-      "a": 734.5,
-      "n": "Tow",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 295,
-      "n": "Preservation",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 175,
-      "n": "Car Cover / Tarp",
-      "on": true,
-      "t": 1
-     },
-     {
-      "a": 185,
-      "n": "Pre-Scan",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 550,
-      "n": "Tear-Down",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Blueprint",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Admin",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 200,
-      "n": "Clean-Up",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 150,
-      "n": "Lot Fee",
-      "on": true,
-      "t": 0
-     }
-    ],
-    "rate": 110,
-    "through": "2026-12-09"
-   },
-   "make": "Volvo",
-   "model": "S60 Premier (T5)",
-   "next": "Adam: confirm the Volvo left 12/09 and how it was paid (card number taken, amount charged, receipt) — then Released. Confirm the $100 / $200 split on R2. If still here, re-schedule with Copart (972) 627-4978, card +5% only.",
-   "notes": "12/09 10:52 AM driver (832) 425-7971 → Junior (60 s): at the gate, white Volvo, in neutral; 'I got the credit card, how much is it?' Junior: 'I think it's 4,000'; to call Adam to take the card number.\n12/09 10:46 AM driver (832) 425-7971 → Junior (115 s): picking up the 2015 Volvo; has a check only, no card from Copart; Junior: no checks — the Ford/Ram pickup check from the other day hasn't cleared; get a card number from Copart; driver: 5 minutes.\n12/09 9:55 AM Allstate Daniel Martinez (704) 972-3073 → Junior (47 s): working with Copart to get the Volvo picked up today; Junior: fine.\n12/09 11:08 AM Owner: released for $4,000 + $100 processing → R2 $4,300.00.\n12/08 2:48 PM Copart (972) 627-4978 for Allstate → Jasmine (278 s): released, keys, towable, address OK; breakdown read: $4,284.69 thru 12/08; no checks, cash or card +5%; pickup 9–3, call ahead 1 hr; no VSF.\n12/08 2:41 PM (832) 746-8865 → Jasmine (36 s): 'I have a vehicle there I need to release to my insurance company — Volvo S60.' Verbal release.\n12/08 12:30 PM Copart for Allstate → Jasmine (56 s): released? Jasmine: waiting on owner's verbal release.\n12/08 9:50 AM Copart virtual agent Matt (346) 597-5481 → Adam (106 s): release text reminder (not received); Adam: 'I believe it is released', flatbed, keys.\n12/08 9:55 AM INV-20261208-002 R1 $4,284.69 thru 12/08 built (10 d from 11/29). Not sent.\n12/08 Row re-keyed from S60-WDH6463 to the VIN; car file renamed cars/2015-S60-305378.md.\n12/07 4:49 PM Copart Connect lot 80454626 assigned — Allstate claim 000844484634-01-D, owner Ian Dobbs, VIN YV126MFB7F2305378 (check digit valid, pos 10 F = 2015); Copart text (972) 441-7442 same minute.\n11/30/2026 — Mailbox and Jotform searched for Volvo / S60 / plate: nothing. No paper work order photo on file.\n11/29/2026 — Opened from owner's lot photos (4): front x2, rear, LT rear 3/4. White, light interior, TX plate WDH-6463, front impact, airbags deployed.",
-   "owner": "Ian Dobbs (per Copart assignment) — phone TBD; owner-side caller (832) 746-8865 released it 12/08",
-   "rate": 110,
-   "ro": "RO-20261129-001",
-   "status": "Awaiting Pickup",
-   "through": "2026-12-09",
-   "updated": "2026-12-18T09:40:00-06:00",
-   "vin": "YV126MFB7F2305378",
-   "year": "2015",
-   "id": "YV126MFB7F2305378",
-   "version": 8,
-   "updatedAt": "2026-12-18T16:05:35.645162Z"
-  },
-  {
-   "adjuster": "Progressive 'Riana' (440) 697-7555 (email TBD); IAA Release Specialists Juliemar Flores (12/08) / William Visnosky (12/09) (866) 339-8349, juliemar.flores@iaai.com, william.visnosky@iaai.com, cc AshlandReleaseCenter@IAAI.com",
-   "bal": 3000,
-   "carrier": "Progressive — IAA stock 46820214 (assigned 12/08)",
-   "claim": "26-471616533 (confirmed by IAA 12/08)",
-   "date": "2026-12-07",
-   "dol": "2026-12-07",
-   "due": "PICKUP NOT CONFIRMED. Owner set $3,000.00 FLAT 12/10 (most recent instruction) — second INV-20261210-001 R1 at $3,000, not sent; IAA holds the earlier R1 $3,570.24 thru 12/10. Invoice number duplicates the Escalade 2024 — renumber before sending. If the flat is dropped, full stack thru 12/18 (12 d) = $4,522.84; +$119.08/day.",
-   "fees": {
-    "adj": 0,
-    "cardPct": 0,
-    "flat": "",
-    "intake": "2026-12-07",
-    "lines": [
-     {
-      "a": 734.5,
-      "n": "Tow",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 295,
-      "n": "Preservation",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 175,
-      "n": "Car Cover / Tarp",
-      "on": true,
-      "t": 1
-     },
-     {
-      "a": 185,
-      "n": "Pre-Scan",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 550,
-      "n": "Tear-Down",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Blueprint",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Admin",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 200,
-      "n": "Clean-Up",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 150,
-      "n": "Lot Fee",
-      "on": true,
-      "t": 0
-     }
-    ],
-    "rate": 110,
-    "through": "2026-12-09"
-   },
-   "make": "GMC",
-   "model": "Acadia",
-   "next": "Adam: decide — collect $3,570.24 + $119.08/day as sent to IAA, or re-send the $3,000 flat invoice (renumbered). Collect from the IAA tower at pickup, cash or card, no checks. Intake photos; Riana's email.",
-   "notes": "12/11 9:02 AM sweep: the 12/10 9:51 AM send to IAA ($3,570.24 R1 PDF) found in Sent Items; conflicts with the later $3,000 flat R1 (not sent); duplicate invoice number with the Escalade 2024.\n12/10 4:16 PM Jotform reminder: 'Review Submitted Authorization' still pending.\n12/10 3:32 PM owner (another chat): $3,000 flat → second INV-20261210-001 R1 $3,000.00 (stack $3,570.24 less Discount $570.24). Not sent.\n12/10 9:51 AM HTX → IAA 'See attached' — INV-20261210-001 R1 $3,570.24 through 12/10, +$119.08/day; cash or card +5%, no checks, pickup M–F 9–3.\n12/09 12:02 PM IAA Pick Up Information Required — SECOND request (William Visnosky), same data, est. pickup 12/09. 12/09 4:16 PM Jotform reminder: 'Review Submitted Authorization' still pending.\n12/08 4:17 PM Jotform reminder: 'Review Submitted Authorization' task still pending.\n12/08 11:58 AM IAA Pick Up Information Required — stock 46820214, claim 26-471616533, DOL 12/07, owner 'Amrik Sandhu', est. pickup 12/08; charges / tax / start date / rate / payable / card / VSF questions. (IAA has our phone as 832-497-6621 — wrong.)\n12/08 11:52 AM Progressive Riana (440) 697-7555 → Jasmine (115 s): owner conferenced in w/ Hindi interpreter, verbal release to Progressive / IAA; Jasmine: charges not ready, will email.\n12/08 9:55 AM Jotform Vehicle Intake Form (sub 6725544780418535753) dated 12/08: name, phone, 2025 GMC Acadia, VIN only.\n12/07 5:03 PM Progressive 'Riana' (440) 697-7555 → Sona (175 s): release to insurance company via IAA, no stock # yet, 2025 GMC Acadia, claim 26471616533 (as heard), email '…156977@progressive.com' (as heard); told to email service@; pickup Mon–Fri 9–3; nothing releases until paid.\n12/07 4:17 PM Jotform Authorization Form (251521536582153, sub 6724910048948308494), dated 12/07, signed: Amrik Singh, 11114 Riata Canyon Dr, Cypress TX 77433, (201) 301-4533, 2025 GMC Acadia, VIN 1GKENKRS5SJ295251 (check digit valid, pos 10 S = 2025). Car file cars/2025-Acadia-295251.md.",
-   "owner": "Amrik Singh — (201) 301-4533",
-   "rate": 110,
-   "ro": "RO-20261207-001",
-   "status": "Awaiting Pickup",
-   "through": "2026-12-11",
-   "updated": "2026-12-18T09:40:00-06:00",
-   "vin": "1GKENKRS5SJ295251",
+   "stop": "2026-12-21",
+   "through": "2026-12-21",
+   "updated": "2026-12-23T01:50:00Z",
+   "vin": "",
    "year": "2025",
-   "id": "1GKENKRS5SJ295251",
-   "version": 7,
-   "updatedAt": "2026-12-18T16:05:35.631067Z"
+   "id": "Cadillac-Stephen-in20261201",
+   "version": 18,
+   "updatedAt": "2026-12-23T01:36:28.70689Z"
   },
   {
    "adjuster": "",
@@ -1846,6 +1451,94 @@
    "updatedAt": "2026-11-26T20:44:33.186856Z"
   },
   {
+   "adjuster": "Progressive 'James' (682) 999-3529 — no email; field appraiser 'Alan' (346) 292-6942; IAA Release Specialist William Visnosky (866) 339-8349, william.visnosky@iaai.com, cc AshlandReleaseCenter@IAAI.com",
+   "bal": 7714.16,
+   "carrier": "Progressive — IAA stock 46804766 (assigned 12/05)",
+   "claim": "26-359812461 (intake form 10/30; confirmed by IAA 12/09)",
+   "date": "2026-10-30",
+   "dol": "2026-10-28",
+   "due": "PICKUP 12/11 NOT CONFIRMED. Negotiated $7,714.16 (INV-20261211-001 R1, thru 12/11, −$500) stands if IAA took it 12/11; IAA/driver carried $7,714.66 (R0). If still on the lot: full stack thru 12/18 (50 d) $9,047.69, or $8,547.69 with the $500 off; +$119.08/day. Cash or card +5%, no checks.",
+   "fees": {
+    "adj": 499.5,
+    "cardPct": 0,
+    "flat": "",
+    "intake": "2026-10-30",
+    "lines": [
+     {
+      "a": 734.5,
+      "n": "Tow",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 295,
+      "n": "Preservation",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 175,
+      "n": "Car Cover / Tarp",
+      "on": true,
+      "t": 1
+     },
+     {
+      "a": 185,
+      "n": "Pre-Scan",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 550,
+      "n": "Tear-Down",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Blueprint",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Admin",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 200,
+      "n": "Clean-Up",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 150,
+      "n": "Lot Fee",
+      "on": true,
+      "t": 0
+     }
+    ],
+    "rate": 110,
+    "through": "2026-12-11"
+   },
+   "make": "Cadillac",
+   "model": "Escalade",
+   "next": "Adam: did IAA take it 12/11? Record what was collected ($7,714.66 / $7,714.16, cash or card) and tap Picked up. If still on the lot, give IAA (802) 252-0183 / Visnosky the Monday figure $8,071.39 thru 12/14 and send them R1. Confirm owner name (Jose Reyes vs Lopez Montalvo). Auth form, photos, plate / mileage.",
+   "notes": "12/12 9:02 AM sweep: 12/11 negotiation, IAA scheduling, driver calls and the R0/R1 sends logged; totals verified in code; pickup unconfirmed; Sona gave the driver the wrong office number (832) 497-6621 when he asked about payment.\n12/11 1:09 PM Adam → Jasmine: INV-20261211-001 R0 $7,714.66 (adj −$499.50). 1:20 PM + 1:22 PM: R1 $7,714.16 (adj −$500.00). RO-20261030-001, 43 d, 'cash only'. Not sent to IAA.\n12/11 12:10 PM IAA Transportation Anthony (832) 312-6604 → Adam (49 s): has the total $7,714.66 — Adam: correct; ~1 hour out. 12:07 PM Anthony → Sona (129 s): stock 46804766, asked cash only?; Sona gave (832) 497-6621 (wrong).\n12/11 10:49 AM IAA Leticia (802) 252-0183 + Progressive James → Jasmine (113 s): negotiated amount $7,714.66 confirmed, today only; Monday adds days ($110/d + 8.25%); cash preferred, card +5%; pickup 9–3; keys + receipt to driver.\n12/11 10:38 AM Progressive James (682) 999-3529 → Jasmine (164 s): Escalade for 'Sylvia Lopez Montalvo', VIN …4333; IAA gave him ~$8,000, can it be lowered? Jasmine: max $500 off; $8,214.16 now → $7,714.16 if picked up today; James to get supervisor OK and authorize IAA.\n12/11 9:14 AM IAA Mara (802) 252-0183 → Jasmine (152 s): Escalade ready? adjuster will call to negotiate; callback 1 PM.\n12/11 9:02 AM sweep: 12/10 send to IAA verified; status → Awaiting Pickup.\n12/10 9:44 AM HTX → IAA 'See attached' — INV-20261210-001 R0 $8,095.09 through 12/10, +$119.08/day.\n12/09 12:38 PM IAA Pick Up Information Required — stock 46804766, claim 26-359812461, DOL 10/28/2026, assignment 12/05, owner 'Lopez-montalvo Lopez-montalvo', est. pickup 12/09; William Visnosky (866) 339-8349.\n12/04 10:25 AM Progressive Alan (346) 292-6942 → Jasmine: re-inspection done. 12/03 4:15 PM Alan → Adam: needs more documentation. 12/02 Progressive inspected on site.\n11/18 10:13 AM Progressive 'James' (682) 999-3529 (Sona): claim 26-359812461. Intake form 10/30; no authorization, no photos. Not the 2019 Escalade / Luke. Car file cars/2024-Escalade-334333.md.",
+   "owner": "Jose Reyes — (832) 286-6454",
+   "rate": 110,
+   "ro": "RO-20261030-001",
+   "status": "Released",
+   "through": "2026-12-11",
+   "updated": "2026-12-22T18:50:25.768Z",
+   "vin": "1GYS3AKL7RR334333",
+   "year": "2024",
+   "id": "1GYS3AKL7RR334333",
+   "version": 14,
+   "updatedAt": "2026-12-22T18:50:25.945432Z"
+  },
+  {
    "adjuster": "TBD — IAA driver (832) 207-7196 (reassigned off the job 11/19; IAA only)",
    "bal": 4850.08,
    "carrier": "Progressive — IAA stock 46614867",
@@ -2153,6 +1846,393 @@
    "id": "5NPE34AF3KH770707",
    "version": 17,
    "updatedAt": "2026-12-12T15:08:27.184694Z"
+  },
+  {
+   "adjuster": "Progressive — Lynette (806) 412-4075 (texted 12/01)",
+   "bal": 5110.08,
+   "carrier": "Progressive (third party's carrier) — assigned to IAA (callers (802) 252-0183, 12/11); IAA stock TBD",
+   "claim": "26-743103486 (texted by Denese 12/01 as '26743103486'); CONFLICT: HPD card read '977286 87' — texted number stands until Progressive confirms",
+   "date": "2026-11-28",
+   "due": "NOT RELEASED. INV-20261208-001 R3 $5,110.08 thru 12/18 (21 d; R2 stack: no tarp, no Blueprint, Admin $495) built 12/18, NOT SENT; +$119.08/day. Denese: do NOT release to IAA until Progressive's settlement is in writing; wants Adam's valuation. Belongings visit was set for Wed 12/16 — confirm she came.",
+   "email": "denese.roberson28@gmail.com",
+   "fees": {
+    "adj": 0,
+    "cardPct": 0,
+    "flat": "",
+    "intake": "2026-11-28",
+    "lines": [
+     {
+      "a": 734.5,
+      "n": "Tow",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 295,
+      "n": "Preservation",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 175,
+      "n": "Car Cover / Tarp",
+      "on": false,
+      "t": 1
+     },
+     {
+      "a": 185,
+      "n": "Pre-Scan",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 550,
+      "n": "Tear-Down",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Blueprint",
+      "on": false,
+      "t": 0
+     },
+     {
+      "a": 495,
+      "n": "Admin",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 200,
+      "n": "Clean-Up",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 150,
+      "n": "Lot Fee",
+      "on": true,
+      "t": 0
+     }
+    ],
+    "rate": 110,
+    "through": "2026-12-18"
+   },
+   "make": "Hyundai",
+   "model": "Elantra",
+   "next": "Adam: Denese on the lot WEDNESDAY 12/16 morning (not Monday) — belongings + have the valuation (73,430 mi) ready before she releases. Hold IAA until she releases; then send Progressive / IAA the charges through the pickup date (Lynette (806) 412-4075, IAA (802) 252-0183).",
+   "notes": "12/14 8:31 AM Denese (214) 404-5624 text: 'This is Denese with the black Hyundai Elantra. I will be stopping by Wednesday morning to get the belongings from the vehicle. I should have transportation by then.' Monday visit off → Wed 12/16. 12/14 9:02 AM sweep: thru 12/14 $4,633.78 / 12/16 $4,871.93 computed in code.\n12/12 9:02 AM sweep: IAA's two pickup calls and Denese's two calls logged; not released; Monday belongings + valuation; thru 12/12 $4,395.63 computed in code.\n12/11 3:43 PM Denese (214) 404-5624 → Adam's line (211 s): won't make it before close; coming Monday first thing; wants the vehicle valuation report — Jasmine: Adam will appraise vs market value and provide paperwork if the offer is short; don't release to IAA until the pay amount is in writing. 3:36 PM Denese → Jasmine (103 s): closing time? coming from Katy for belongings ('the black one'); trunk may not open.\n12/11 3:31 PM IAA Irene (802) 252-0183 for Progressive → Jasmine (108 s): is the Elantra released and ready? Jasmine: no verbal release yet; customer must release; Irene to coordinate with the owner and call back.\n12/11 9:14 AM IAA Mara (802) 252-0183 → Jasmine (152 s): Elantra for Denise Roberson registered for pickup? Jasmine: no verbal release confirmed; callback 1 PM.\n12/08 9:43–9:50 AM fee selections set; INV-20261208-001 R1 $4,403.76 → R2 $3,919.33. Not sent.\n12/04 4:09 PM Denese → Adam (8 s): dropped.\n12/01 texts: claim 26743103486; adjuster Lynette 806-412-4075. 12/01 10:58 AM Denese ↔ Adam (157 s). 12/01 HPD card photo: Progressive 977286 87; NC 44942544 (accident report # 2611-10618).\n11/30 Vehicle Intake Form dated 11/30 — CONFLICT with 11/28 authorization. 11/29 lot photos (5): VIN label matches, odometer 73,430, TX plate PKS-1320, rear impact. Opened 11/29 from the 11/28 Jotform Authorization Form. Car file cars/2021-Elantra-007471.md.",
+   "owner": "Denese Roberson",
+   "phone": "(214) 404-5624",
+   "rate": 110,
+   "ro": "RO-20261128-001",
+   "status": "Released",
+   "through": "2026-12-18",
+   "updated": "2026-12-22T18:50:43.998Z",
+   "vin": "5NPLS4AG2MH007471",
+   "year": "2021",
+   "id": "5NPLS4AG2MH007471",
+   "version": 15,
+   "updatedAt": "2026-12-22T18:50:44.188254Z"
+  },
+  {
+   "adjuster": "State Farm 'Shontay' — TL desk (855) 231-1590 / statefarmclaims@statefarm.com (claim # in subject); IAA Gilbert Arig (866) 339-8349, gilbert.arig@iaai.com, cc AshlandReleaseCenter@IAAI.com (Jocelme Namias); IAA charges callers (802) 252-0183 (Gilbert, Prince, Leanne, Sheila — sheilaann.molina@iaa.com bounces)",
+   "bal": 4669.5,
+   "carrier": "State Farm — IAA stock 46758117 (assigned 12/01)",
+   "claim": "53-0Z1Z-165 (IAA: 530Z1Z165)",
+   "date": "2026-11-29",
+   "dol": "2026-11-29",
+   "due": "PICKUP 12/10 NOT CONFIRMED. Agreed figure $4,669.50 (INV-20261210-002 R2, thru 12/10) stands if the IAA driver took it 12/10 with cash. If still on the lot: full stack thru 12/18 (20 d) = $5,475.44; +$119.08/day. Record paid / cash / amount and set Released.",
+   "make": "Chevrolet",
+   "model": "Malibu",
+   "next": "",
+   "notes": "12/10 5:24 PM IAA driver (713) 429-3771 → Sona (29 s): on the way to pick up the car. Texts 5:25 PM 'On the way', 5:28 PM 'To u' / '5 min'. Outcome not recorded.\n12/10 5:50 PM owner (another chat): INV-20261210-002 R1 $4,522.84 → R2 $4,669.50 (Tear-Down +100, Admin +46.66). Not sent.\n12/10 2:41 PM driver → Sona (hours); 2:42 PM Adam → driver (46 s): has the cash; Adam can be there until ~5–6 PM; driver doing HTX last.\n12/10 2:24 PM IAA driver (713) 429-3771 → Adam (143 s): picking up the 2015 Chevrolet, 'Ron Smith', paying cash; Adam: $4,522; driver: IAA gave him $4,669.50; Adam: keep $100, bring it.\n12/10 9:41 AM HTX 'Claim 530Z1Z165 Pick Up Information Required…' to statefarmclaims@statefarm.com + gilbert.arig@iaai.com cc Ashland: 12/07 breakdown re-forwarded ($4,165.61 thru 12/07, +$119.08/day). (9:37 AM first attempt went out blank.)\n12/10 9:33 AM State Farm Shontay (855) 231-1590 → Adam (265 s, recorded): IAA asking approval of a lump sum; needs the breakdown; could not find the 12/07 email; claim 53-0Z1Z-165 confirmed; Adam re-sending now.\n12/07 1:07 PM IAA Ashland Release Center (Jocelme Namias): 'Thank you.'\n12/07 10:17 AM HTX reply-all on the IAA thread (Gilbert Arig, Ashland): 'Vehicle is released' + stack 11/29–12/07 (9 d) $4,165.61, +$119.08/day.\n12/07 9:15 AM HTX '2015 Chevy Malibu' breakdown to Sheilaann.molina@iaa.com — undeliverable.\n12/07 9:07 AM IAA 'Sheila' (802) 252-0183 ↔ Adam (544 s): released? Adam: yes; breakdown needed; Adam to email it.\n12/07 8:57 AM State Farm adjuster 'Shontay' (855) 231-1590 → Sona (116 s): RELEASE, claim 53-0Z1Z-165; email charges to statefarmclaims@statefarm.com with the claim # in the subject.\n12/04 3:22 PM IAA 'Leanne' → Jasmine: released? not yet, no verbal.\n12/04 10:18 AM Caera → Jasmine (309 s): SF told her to tell HTX they're coming; claim 53-0Z1Z-165; policy address 15058 Puttle Ln, Iola, TX 77861.\n12/03 4:03 PM IAA 'Prince' → Junior: not released, verbal needed. 12/02 IAA Gilbert → Jasmine: not released. 12/02 9:03 AM IAA 'Pick Up Information Required' stock 46758117, SF claim 530Z1Z165, DOL 11/29, owner RON SMITH.\n12/01 Adam ↔ Caera: hold for valuation; lien above value. 11/29 opened from the signed paper Work Authorization; key on hand. Car file cars/2015-Malibu-Lerner.md.",
+   "owner": "Caera Lerner — (737) 224-3592",
+   "paid": 4669.5,
+   "paid_method": "amount/method not confirmed",
+   "rate": 110,
+   "released_by": "IAA",
+   "ro": "RO-20261129-001",
+   "status": "Released",
+   "stop": "2026-12-10",
+   "through": "2026-12-10",
+   "updated": "2026-12-23T01:32:00Z",
+   "vin": "1G11D5SL8FF341402",
+   "year": "2015",
+   "id": "1G11D5SL8FF341402",
+   "version": 14,
+   "updatedAt": "2026-12-23T01:27:24.319842Z"
+  },
+  {
+   "adjuster": "TBD — claims@claims.allstate.com; Copart Call For Release desk (972) 627-4978",
+   "bal": 4300,
+   "carrier": "Allstate — Copart lot 80454626 (assigned 12/07)",
+   "claim": "000844484634-01-D",
+   "date": "2026-11-29",
+   "due": "PICKUP 12/09 NOT CONFIRMED. Owner released for $4,300.00 total (INV-20261208-002 R2: $4,000 + $100 processing + $200 card — split to confirm). Copart driver 12/09 had a check (refused), then a card. If still on the lot: full stack thru 12/18 (20 d) = $5,475.44; +$119.08/day.",
+   "fees": {
+    "adj": 0,
+    "cardPct": 0,
+    "flat": "",
+    "intake": "2026-11-29",
+    "lines": [
+     {
+      "a": 734.5,
+      "n": "Tow",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 295,
+      "n": "Preservation",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 175,
+      "n": "Car Cover / Tarp",
+      "on": true,
+      "t": 1
+     },
+     {
+      "a": 185,
+      "n": "Pre-Scan",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 550,
+      "n": "Tear-Down",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Blueprint",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Admin",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 200,
+      "n": "Clean-Up",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 150,
+      "n": "Lot Fee",
+      "on": true,
+      "t": 0
+     }
+    ],
+    "rate": 110,
+    "through": "2026-12-09"
+   },
+   "make": "Volvo",
+   "model": "S60 Premier (T5)",
+   "next": "",
+   "notes": "12/09 10:52 AM driver (832) 425-7971 → Junior (60 s): at the gate, white Volvo, in neutral; 'I got the credit card, how much is it?' Junior: 'I think it's 4,000'; to call Adam to take the card number.\n12/09 10:46 AM driver (832) 425-7971 → Junior (115 s): picking up the 2015 Volvo; has a check only, no card from Copart; Junior: no checks — the Ford/Ram pickup check from the other day hasn't cleared; get a card number from Copart; driver: 5 minutes.\n12/09 9:55 AM Allstate Daniel Martinez (704) 972-3073 → Junior (47 s): working with Copart to get the Volvo picked up today; Junior: fine.\n12/09 11:08 AM Owner: released for $4,000 + $100 processing → R2 $4,300.00.\n12/08 2:48 PM Copart (972) 627-4978 for Allstate → Jasmine (278 s): released, keys, towable, address OK; breakdown read: $4,284.69 thru 12/08; no checks, cash or card +5%; pickup 9–3, call ahead 1 hr; no VSF.\n12/08 2:41 PM (832) 746-8865 → Jasmine (36 s): 'I have a vehicle there I need to release to my insurance company — Volvo S60.' Verbal release.\n12/08 12:30 PM Copart for Allstate → Jasmine (56 s): released? Jasmine: waiting on owner's verbal release.\n12/08 9:50 AM Copart virtual agent Matt (346) 597-5481 → Adam (106 s): release text reminder (not received); Adam: 'I believe it is released', flatbed, keys.\n12/08 9:55 AM INV-20261208-002 R1 $4,284.69 thru 12/08 built (10 d from 11/29). Not sent.\n12/08 Row re-keyed from S60-WDH6463 to the VIN; car file renamed cars/2015-S60-305378.md.\n12/07 4:49 PM Copart Connect lot 80454626 assigned — Allstate claim 000844484634-01-D, owner Ian Dobbs, VIN YV126MFB7F2305378 (check digit valid, pos 10 F = 2015); Copart text (972) 441-7442 same minute.\n11/30/2026 — Mailbox and Jotform searched for Volvo / S60 / plate: nothing. No paper work order photo on file.\n11/29/2026 — Opened from owner's lot photos (4): front x2, rear, LT rear 3/4. White, light interior, TX plate WDH-6463, front impact, airbags deployed.",
+   "owner": "Ian Dobbs (per Copart assignment) — phone TBD; owner-side caller (832) 746-8865 released it 12/08",
+   "paid": 4300,
+   "paid_method": "amount/method not confirmed",
+   "rate": 110,
+   "released_by": "Copart",
+   "ro": "RO-20261129-001",
+   "status": "Released",
+   "stop": "2026-12-09",
+   "through": "2026-12-09",
+   "updated": "2026-12-23T01:32:00Z",
+   "vin": "YV126MFB7F2305378",
+   "year": "2015",
+   "id": "YV126MFB7F2305378",
+   "version": 10,
+   "updatedAt": "2026-12-23T01:27:24.32808Z"
+  },
+  {
+   "adjuster": "Timothy Gammon (704) 972-3221, fax (866) 447-4293, claims@claims.allstate.com (Conversation IDs FR369f2ffb1c014f charges; FR6a1465859efe42 Storage Team request 12/11)",
+   "bal": 5166.93,
+   "carrier": "Allstate — Copart lot 81900586",
+   "claim": "0845745751",
+   "date": "2026-12-03",
+   "due": "RELEASED 12/21 — PAYMENT IN DISPUTE. Owner 12/22: Copart picked it up on the claim that Adam approved releasing for $3,500 — FALSE, HTX never approved $3,500. Quo record: 12/21 12:21 PM Allstate Gammon offered max $3,000, Adam countered $3,750, Gammon to check and call back — no agreement, no callback on file. Copart driver calls 3:25 / 3:27 PM: no amount discussed. Charges thru 12/21 (19 d, no tarp) $5,166.93. Amount collected / method / receipt NOT on file.",
+   "fees": {
+    "adj": 0,
+    "cardPct": 0,
+    "flat": "",
+    "intake": "2026-12-03",
+    "lines": [
+     {
+      "a": 734.5,
+      "n": "Tow",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 295,
+      "n": "Preservation",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 175,
+      "n": "Car Cover / Tarp",
+      "on": false,
+      "t": 1
+     },
+     {
+      "a": 185,
+      "n": "Pre-Scan",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 550,
+      "n": "Tear-Down",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Blueprint",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Admin",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 200,
+      "n": "Clean-Up",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 150,
+      "n": "Lot Fee",
+      "on": true,
+      "t": 0
+     }
+    ],
+    "rate": 110,
+    "through": "2026-12-18"
+   },
+   "make": "Mitsubishi",
+   "model": "Mirage G4",
+   "next": "OWNER 12/22: $4,500.00 IS THE FLOOR. Adam: confirm what was collected at pickup (amount, cash / card, receipt) and who released it; send Allstate (claims@claims.allstate.com, Gammon, Conversation ID FR6a1465859efe42) the written dispute of the $3,500 figure and the request for the balance to $4,500.00. Log any Allstate / Copart call or email on claim 0845745751 / lot 81900586.",
+   "notes": "12/15/2026 — INV-20261208-003 R3 built: $4,452.48 thru 12/15 (13 d × $110 = $1,430.00 T; tax $117.98; non-taxable $2,904.50), with a support-for-charges page. Not sent. Still missing for Allstate: signed authorization, tow bill, pre-scan. Reply drafted in chat.\n12/12 9:02 AM sweep: Allstate's 12/11 information request logged; none of the four items on file; thru 12/12 $4,095.25 computed in code.\n12/11 9:56 PM Allstate (Timothy Gammon) 'Allstate claim: 000845745751': Storage Team needs signed repair authorization, tow bill, pre-scan copy, support for charges. Conversation ID FR6a1465859efe42.\n12/08 11:11 AM HTX → claims@claims.allstate.com: INV-20261208-003 R2 $3,618.95 thru 12/08 attached ('See attached').\n12/08 Owner: total loss, invoice. Row and car file cars/2022-MirageG4-Reyes.md opened; no forms, VIN or photos on file. R1 $3,808.39 → R2 $3,618.95 (no tarp).\n12/07 4:55 PM Allstate 'Email for charges' — Timothy Gammon. Virtual Assist done 12/07 (Tim (704) 972-3221; 'Vasudha' (234) 269-3091).\n12/03 1:03 PM Allstate Virtual Assist email: claim 000845745751, DARLENE REYES, 2022 Mitsubishi Mirage G4.",
+   "owner": "Darlene Reyes — phone TBD",
+   "rate": 110,
+   "ro": "RO-20261203-001",
+   "status": "Released",
+   "through": "2026-12-21",
+   "updated": "2026-12-18T10:45:00-06:00",
+   "vin": "ML32FUFJXNHF09476",
+   "year": "2022",
+   "id": "MirageG4-2022-Reyes",
+   "version": 11,
+   "updatedAt": "2026-12-22T15:52:41.731624Z"
+  },
+  {
+   "adjuster": "Progressive 'Riana' (440) 697-7555 (email TBD); IAA Release Specialists Juliemar Flores (12/08) / William Visnosky (12/09) (866) 339-8349, juliemar.flores@iaai.com, william.visnosky@iaai.com, cc AshlandReleaseCenter@IAAI.com",
+   "bal": 3000,
+   "carrier": "Progressive — IAA stock 46820214 (assigned 12/08)",
+   "claim": "26-471616533 (confirmed by IAA 12/08)",
+   "date": "2026-12-07",
+   "dol": "2026-12-07",
+   "due": "PICKUP NOT CONFIRMED. Owner set $3,000.00 FLAT 12/10 (most recent instruction) — second INV-20261210-001 R1 at $3,000, not sent; IAA holds the earlier R1 $3,570.24 thru 12/10. Invoice number duplicates the Escalade 2024 — renumber before sending. If the flat is dropped, full stack thru 12/18 (12 d) = $4,522.84; +$119.08/day.",
+   "fees": {
+    "adj": 0,
+    "cardPct": 0,
+    "flat": "",
+    "intake": "2026-12-07",
+    "lines": [
+     {
+      "a": 734.5,
+      "n": "Tow",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 295,
+      "n": "Preservation",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 175,
+      "n": "Car Cover / Tarp",
+      "on": true,
+      "t": 1
+     },
+     {
+      "a": 185,
+      "n": "Pre-Scan",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 550,
+      "n": "Tear-Down",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Blueprint",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Admin",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 200,
+      "n": "Clean-Up",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 150,
+      "n": "Lot Fee",
+      "on": true,
+      "t": 0
+     }
+    ],
+    "rate": 110,
+    "through": "2026-12-09"
+   },
+   "make": "GMC",
+   "model": "Acadia",
+   "next": "",
+   "notes": "12/11 9:02 AM sweep: the 12/10 9:51 AM send to IAA ($3,570.24 R1 PDF) found in Sent Items; conflicts with the later $3,000 flat R1 (not sent); duplicate invoice number with the Escalade 2024.\n12/10 4:16 PM Jotform reminder: 'Review Submitted Authorization' still pending.\n12/10 3:32 PM owner (another chat): $3,000 flat → second INV-20261210-001 R1 $3,000.00 (stack $3,570.24 less Discount $570.24). Not sent.\n12/10 9:51 AM HTX → IAA 'See attached' — INV-20261210-001 R1 $3,570.24 through 12/10, +$119.08/day; cash or card +5%, no checks, pickup M–F 9–3.\n12/09 12:02 PM IAA Pick Up Information Required — SECOND request (William Visnosky), same data, est. pickup 12/09. 12/09 4:16 PM Jotform reminder: 'Review Submitted Authorization' still pending.\n12/08 4:17 PM Jotform reminder: 'Review Submitted Authorization' task still pending.\n12/08 11:58 AM IAA Pick Up Information Required — stock 46820214, claim 26-471616533, DOL 12/07, owner 'Amrik Sandhu', est. pickup 12/08; charges / tax / start date / rate / payable / card / VSF questions. (IAA has our phone as 832-497-6621 — wrong.)\n12/08 11:52 AM Progressive Riana (440) 697-7555 → Jasmine (115 s): owner conferenced in w/ Hindi interpreter, verbal release to Progressive / IAA; Jasmine: charges not ready, will email.\n12/08 9:55 AM Jotform Vehicle Intake Form (sub 6725544780418535753) dated 12/08: name, phone, 2025 GMC Acadia, VIN only.\n12/07 5:03 PM Progressive 'Riana' (440) 697-7555 → Sona (175 s): release to insurance company via IAA, no stock # yet, 2025 GMC Acadia, claim 26471616533 (as heard), email '…156977@progressive.com' (as heard); told to email service@; pickup Mon–Fri 9–3; nothing releases until paid.\n12/07 4:17 PM Jotform Authorization Form (251521536582153, sub 6724910048948308494), dated 12/07, signed: Amrik Singh, 11114 Riata Canyon Dr, Cypress TX 77433, (201) 301-4533, 2025 GMC Acadia, VIN 1GKENKRS5SJ295251 (check digit valid, pos 10 S = 2025). Car file cars/2025-Acadia-295251.md.",
+   "owner": "Amrik Singh — (201) 301-4533",
+   "paid": 3500,
+   "paid_method": "IAA (method not recorded)",
+   "rate": 110,
+   "released_by": "IAA",
+   "ro": "RO-20261207-001",
+   "status": "Released",
+   "stop": "2026-12-11",
+   "through": "2026-12-11",
+   "updated": "2026-12-23T01:30:00Z",
+   "vin": "1GKENKRS5SJ295251",
+   "year": "2025",
+   "id": "1GKENKRS5SJ295251",
+   "version": 9,
+   "updatedAt": "2026-12-23T01:26:48.669744Z"
   },
   {
    "adjuster": "",
