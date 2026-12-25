@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-12-24T07:42:48-06:00",
+ "exported_at": "2026-12-25T07:43:07-06:00",
  "source": "HTX Shop WIP Board — https://claude.ai/artifact/M6atqTAvTft5vTgpGfx18r (collection vehicles)",
- "count": 70,
- "open": 21,
+ "count": 71,
+ "open": 22,
  "open_balance": 45045.71,
  "vehicles": [
   {
@@ -134,20 +134,20 @@
    "email": "gaynellcurley79@gmail.com",
    "make": "Land Rover",
    "model": "Range Rover Velar",
-   "next": "Confirm with Direct Auto whether 270213764 is the claim or policy number and get the adjuster; photograph the car (4 corners, impact, VIN plate, odometer); write the estimate.",
-   "notes": "12/23/2026 09:03 AM CST sweep (first run since 12/14): Dropped off 12/18 ~3:10 PM (she called from the gate, referred by 'Marcus'). Vehicle Intake Form 12/18 03:39 PM CST (name spelled 'Curly', mileage 130,000, Direct Auto 270213764) + signed Authorization Form 12/18 05:33 PM CST ('Curley', 3300 Main St 2808, Houston 77002). VIN check digit valid, pos 10 J = 2018. No photos on either form. Car file cars/2018-Velar-736444.md.",
+   "next": "Adam: call State Farm Claims (855) 341-8184 back on the Velar / Gaynell Curley — get the SF claim #, adjuster, and whether State Farm or Direct Auto (270213764) is handling the repair; then photograph the car and write the estimate.",
+   "notes": "12/24/2026 11:03 AM CST sweep: STATE FARM CALLED. (844) 995-6390 → Sona 10:58 AM (108 s): asked for a live agent; 'insurance repairs' — existing repair under 'Ganel Curley', 2018 Land Rover Velar; no claim number; best callback (855) 341-8184 (= State Farm Claims). Sona promised a service writer's callback today. Which side State Farm is on is not stated.\n12/23/2026 09:03 AM CST sweep (first run since 12/14): Dropped off 12/18 ~3:10 PM (she called from the gate, referred by 'Marcus'). Vehicle Intake Form 12/18 03:39 PM CST (name spelled 'Curly', mileage 130,000, Direct Auto 270213764) + signed Authorization Form 12/18 05:33 PM CST ('Curley', 3300 Main St 2808, Houston 77002). VIN check digit valid, pos 10 J = 2018. No photos on either form. Car file cars/2018-Velar-736444.md.",
    "owner": "Gaynell Curley — (404) 246-7877 — gaynellcurley79@gmail.com — 3300 Main St #2808, Houston TX 77002",
    "phone": "(404) 246-7877",
    "rate": 110,
    "ro": "RO-20261218-001",
    "status": "Intake",
    "through": "",
-   "updated": "2026-12-23T09:03:00-06:00",
+   "updated": "2026-12-24T11:03:00-06:00",
    "vin": "SALYB2RX3JA736444",
    "year": "2018",
    "id": "SALYB2RX3JA736444",
-   "version": 1,
-   "updatedAt": "2026-12-23T15:18:55.010226Z"
+   "version": 2,
+   "updatedAt": "2026-12-24T17:05:50.583647Z"
   },
   {
    "adjuster": "TBD",
@@ -272,19 +272,19 @@
    "due": "",
    "make": "Tesla",
    "model": "Model 3",
-   "next": "Adam: call the UAIS supplement hotline (877) 283-8257 again for the re-inspection date (no appraiser contact since the 12/01 call); escalate via zgarci@uaig.net if no date. S3 $9,179.20 unapproved.",
-   "notes": "12/23/2026 09:03 AM CST sweep (first run since 12/14): 12/18 11:37 AM HTX → Carlos Aguilar on the S3 thread: 'We called and set up an appointment on the hotline … have not heard from you guys since.' No UAIS reply as of 12/23.\n12/01 12:04 PM HTX → REV Service (service@helpmerev.com): hotline already called, appraiser to call to schedule the re-inspection, have the car on the frame machine; carrier wrote the LT rear rail for repair — Tesla doesn't allow it to be pulled; teardown found more structural + suspension damage → S3 $9,179.20. S3 email attached (.eml).\n11/30 07:16 AM Carlos Aguilar: 'Please contact the supplement hotline @ 877-283-8257' — no approval. 11/29 02:30 PM HTX emailed S3 to Carlos: S-20260905-001 Rev 3 + photo exhibit P-1–P-9; carrier Supplement 2 gross $15,878.76 / net $13,378.76; S3 additive $9,179.20; revised gross $25,057.96; deductible $2,500; net $22,557.96. Written at $79/$42. Policy TXY-1045175, DOL 07/19/2026. Car file cars/2026-Model3-142648.md.",
+   "next": "Wait for Carlos Aguilar's answer to the 12/24 email (approval or UAIS revised estimate); if nothing by Mon 12/28, Adam calls the UAIS supplement hotline (877) 283-8257 and escalates via zgarci@uaig.net. S3 $9,179.20 unapproved.",
+   "notes": "12/24/2026 11:03 AM CST sweep: 12/24 10:16 AM HTX → Carlos Aguilar on the S3 thread (second chase): 'you came out and inspected the Tesla' — waiting on his advice / approval; car torn down, structural parts not ordered until UAIS signs off; car here since July; asks for an answer this week (approval or revised estimate). No reply yet. Inspection date not on file.\n12/23/2026 09:03 AM CST sweep (first run since 12/14): 12/18 11:37 AM HTX → Carlos Aguilar on the S3 thread: 'We called and set up an appointment on the hotline … have not heard from you guys since.' No UAIS reply as of 12/23.\n12/01 12:04 PM HTX → REV Service (service@helpmerev.com): hotline already called, appraiser to call to schedule the re-inspection, have the car on the frame machine; carrier wrote the LT rear rail for repair — Tesla doesn't allow it to be pulled; teardown found more structural + suspension damage → S3 $9,179.20. S3 email attached (.eml).\n11/30 07:16 AM Carlos Aguilar: 'Please contact the supplement hotline @ 877-283-8257' — no approval. 11/29 02:30 PM HTX emailed S3 to Carlos: S-20260905-001 Rev 3 + photo exhibit P-1–P-9; carrier Supplement 2 gross $15,878.76 / net $13,378.76; S3 additive $9,179.20; revised gross $25,057.96; deductible $2,500; net $22,557.96. Written at $79/$42. Policy TXY-1045175, DOL 07/19/2026. Car file cars/2026-Model3-142648.md.",
    "owner": "Jazmin Mondragon — 6935 Foxport Ln, Humble, TX 77338 — phone TBD",
    "rate": 0,
    "ro": "",
    "status": "Supplement",
    "through": "",
-   "updated": "2026-12-23T09:03:00-06:00",
+   "updated": "2026-12-24T11:03:00-06:00",
    "vin": "5YJ3E1EA9TF142648",
    "year": "2026",
    "id": "5YJ3E1EA9TF142648",
-   "version": 7,
-   "updatedAt": "2026-12-23T15:19:36.430006Z"
+   "version": 8,
+   "updatedAt": "2026-12-24T17:06:10.342857Z"
   },
   {
    "adjuster": "",
@@ -492,6 +492,116 @@
    "updatedAt": "2026-12-09T00:50:49.90181Z"
   },
   {
+   "adjuster": "Timothy Gammon (704) 972-3221, fax (866) 447-4293, claims@claims.allstate.com (Conversation IDs FR369f2ffb1c014f charges; FR6a1465859efe42 Storage Team request 12/11; FRfe4f1cb85a1449 $3,750 confirmation request 12/23)",
+   "bal": 4500,
+   "carrier": "Allstate — Copart lot 81900586",
+   "claim": "0845745751",
+   "date": "2026-12-03",
+   "due": "ALLSTATE 12/23 11:17 PM CST: WAIVED SALVAGE RIGHTS — Copart will NOT pick up. Allstate says 'reasonable towing and storage at prevailing local market rates' will be forwarded to DARLENE for processing, Title Express will contact Darlene about the title, file closes when the title is received. HTX figure stands at $4,500.00 (INV-20261208-003 R9 through 12/23, sent to Allstate 12/23 10:41 PM). Adam told Darlene 12/24 she owes HTX nothing. Cash $4,500.00; card +5% $4,725.00; no checks. Quote $4,500.00 only.",
+   "fees": {
+    "adj": 0,
+    "cardPct": 0,
+    "flat": "",
+    "intake": "2026-12-03",
+    "lines": [
+     {
+      "a": 734.5,
+      "n": "Tow",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 295,
+      "n": "Preservation",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 175,
+      "n": "Car Cover / Tarp",
+      "on": false,
+      "t": 1
+     },
+     {
+      "a": 185,
+      "n": "Pre-Scan",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 550,
+      "n": "Tear-Down",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Blueprint",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 395,
+      "n": "Admin",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 200,
+      "n": "Clean-Up",
+      "on": true,
+      "t": 0
+     },
+     {
+      "a": 150,
+      "n": "Lot Fee",
+      "on": true,
+      "t": 0
+     }
+    ],
+    "rate": 110,
+    "through": "2026-12-18"
+   },
+   "make": "Mitsubishi",
+   "model": "Mirage G4",
+   "next": "Wait for Gammon's answer to HTX's 12/24 2:43 AM request (which charges are disputed, basis for 'local market rates', management review). Adam said he would call Darlene 12/24 — do it. Decide who gets the car out and when now that Copart is off (Darlene owner-retains per Allstate).",
+   "notes": "12/24/2026 10:03 AM CST sweep: Darlene replied 9:05 AM on 'Your Mitsubishi claim – HTX Automotive' (cc Carlos Nieves): 'Thank you for the clarification. We appreciate it.' No Allstate answer yet to the 2:43 AM request; nothing on Quo for this car.\n12/24/2026 09:03 AM CST sweep: HTX SENT INV-20261208-003 R9 $4,500.00 through 12/23 to claims@claims.allstate.com cc darlink1126@gmail.com 12/23 10:41 PM CST (FRfe4f1cb85a1449): no $3,750 was finalized on 12/21, itemized $5,405.08 → $4,500.00 with tear-down and pre-scan waived; cash $4,500 / card $4,725; closed 12/24–12/25; 'please confirm the $4,500.00 in writing so Copart can schedule.' Body says the tow bill is attached — only the R9 PDF was attached. PDF verified: non-taxable $1,999.42 + P&H 21 × 110 = 2,310.00 + tax 190.58 − discount 170.08 = $4,500.00.\nALLSTATE (Gammon) 12/23 11:17 PM CST reply: Allstate has elected to WAIVE ITS SALVAGE RIGHTS and will not arrange pickup; Darlene Reyes / Title Express will follow up on the title for payment; 'reasonable towing and storage charges, based on prevailing rates within the local market area rather than the previously negotiated amount, will be forwarded to Darlene for processing'; file closed once the title is received.\nHTX 12/24 2:43 AM CST reply to claims@ (Darlene addressed in the body, not copied): Darlene will not owe HTX anything, charges are between HTX and Allstate, HTX would cover an independent appraisal if her valuation is affected, wants to speak with her 12/24; to Timothy: Allstate inspected remotely using HTX's resources, invoice already reduced to $4,500, no specific charge identified as unreasonable, asks which charges are disputed, the basis, and a management review (cites Tex. Ins. Code §541.060).\nHTX 12/24 8:12 AM CST direct to darlink1126@gmail.com 'Your Mitsubishi claim – HTX Automotive': reassurance — she won't owe the shop anything; HTX handles the charges with Allstate; call if it affects her valuation / settlement.\n12/23/2026 12:03 PM CST sweep: Allstate Gammon email 11:21 AM 'Allstate claim: 000845745751' to DARLINK1126@GMAIL.COM cc service@ (FRfe4f1cb85a1449): recorded 12/21 12:24 PM call — 'mutually agreed' $3,750; Copart at pickup told $4,200, pickup halted; asks Adam to confirm $3,750 will be honored so the car can be released. Conflicts with the owner's 12/22 'picked up at $3,500' account and the Quo record (no acceptance on the call). No reply sent.\n12/23/2026 09:03 AM CST sweep (first run since 12/14): Logged — 12/15 09:27 AM owner-side caller (713) 410-2057 came to sign the release and pick up his plates (white Mirage G4); 12/16 Copart text form + 'Alicia' virtual agent ×2 + desk call (Sona sent them to email); 12/16 11:11 AM Copart Call For Release email (Der Meei Lee, lot 81900586, VIN ML32FUFJXNHF09476); 12/17 Copart 'Colton' → Jasmine (no verbal yet) and Jasmine's 1:29 PM callback confirming verbal release. Nothing new from Allstate / Copart since the 12/18 release reply; amount collected 12/21 still not on file.\n12/15/2026 — INV-20261208-003 R3 built: $4,452.48 thru 12/15 (13 d × $110 = $1,430.00 T; tax $117.98; non-taxable $2,904.50), with a support-for-charges page. Not sent. Reply drafted in chat.\n12/12 9:02 AM sweep: Allstate's 12/11 information request logged; none of the four items on file; thru 12/12 $4,095.25.\n12/11 9:56 PM Allstate (Timothy Gammon): Storage Team needs signed repair authorization, tow bill, pre-scan copy, support for charges. Conversation ID FR6a1465859efe42.\n12/08 11:11 AM HTX → claims@claims.allstate.com: INV-20261208-003 R2 $3,618.95 thru 12/08 attached.\n12/08 Owner: total loss, invoice. Row and car file cars/2022-MirageG4-Reyes.md opened. R1 $3,808.39 → R2 $3,618.95 (no tarp).\n12/07 4:55 PM Allstate 'Email for charges' — Timothy Gammon. Virtual Assist done 12/07.\n12/03 1:03 PM Allstate Virtual Assist email: claim 000845745751, DARLENE REYES, 2022 Mitsubishi Mirage G4.",
+   "owner": "Darlene Reyes — phone TBD — DARLINK1126@GMAIL.COM (cc on her mail: Carlos Nieves seanhnieves@gmail.com / cnieves@houstonmethodist.org)",
+   "rate": 110,
+   "ro": "RO-20261203-001",
+   "status": "Total Loss",
+   "through": "2026-12-23",
+   "updated": "2026-12-24T10:03:00-06:00",
+   "vin": "ML32FUFJXNHF09476",
+   "year": "2022",
+   "id": "MirageG4-2022-Reyes",
+   "version": 16,
+   "updatedAt": "2026-12-24T16:06:19.411602Z"
+  },
+  {
+   "adjuster": "State Farm 'Corey' (844) 292-8615 ext. 34362 — statefarmclaims@statefarm.com",
+   "bal": "",
+   "carrier": "State Farm",
+   "claim": "53-1C1T-750 (as heard by Sona 12/24 — confirm)",
+   "date": "2026-12-23",
+   "due": "AGERO CHARGES REQUEST 12/24 10:02 AM — case C109394367, DOL 12/23/2026. Reply-all to storageyards@agero.com with the TL invoice, hours (Mon–Fri 9–3) and payment methods (cash or card +5%; no checks). Shop closed 12/24–12/25.",
+   "make": "Acura",
+   "model": "MDX",
+   "next": "Adam: (1) build the TL invoice from 12/23 and reply-all to storageyards@agero.com (case C109394367) — still unanswered; (2) call Agero 'Maria' back at (888) 535-0537 (claim 531C1T750) — two calls today for the charges breakdown; (3) call State Farm 'Corey' (844) 292-8615 ext. 34362 to confirm claim 53-1C1T-750 and tell him the signed release is on file.",
+   "notes": "12/24/2026 01:03 PM CST sweep: AGERO CALLED AGAIN. 'Maria' (315) 517-9280, on behalf of State Farm, → Sona 12:17 PM CST (238 s): RELEASE, claim read as 531C1T750, 2018 Acura MDX confirmed; wants a live person for the breakdown of charges; callback (888) 535-0537; declined to give an email. Sona: owner returns claim calls same business day. Agero's 10:02 AM email charges request (case C109394367) still UNANSWERED — no invoice built, nothing sent.\n12/24/2026 11:03 AM CST sweep: RELEASED TO STATE FARM by the owner — signed HTXAUTOMOTIVE RELEASE AUTHORIZATION (Jotform 253145322632045, submission 6739382802406423769) received 10:19 AM CST: Syed Ali, (713) 530-7804, 16043 Belleshire Ln 77084, 2018 Acura MDX, Released To: State Farm, print name Syed Tayyab Ali, signature attached. Adam texted the form link 10:05 AM and called Syed 10:05 AM (63 s) — Syed had not yet called State Farm about where the car goes. Agero charges request (10:02 AM) still UNANSWERED; no invoice built. Car still on the lot; shop closed 12/24–12/25.\n12/24/2026 10:03 AM CST sweep: STATE FARM → AGERO. Agero Storage Yards email 10:02 AM (subject = VIN): charges request, Agero Case C109394367, 2018 Acura MDX, DOL 12/23/2026; REPLY ALL with an invoice — breakdown, hours of operation, accepted payment methods (virtual MasterCard by phone / email; state any card fee %). Agero Accident Management (866) 359-5425; office caller (315) 517-9280 → Sona 9:51 AM (callback (877) 627-5757, no email). No reply sent.\nOWNER 9:21 AM — Syed Ali → Adam (369 s): wants to release the car to State Farm; Adam promised an online release form by text and advised him to leave the car here for State Farm's field inspection instead. Syed called back 9:41 / 9:43 / 9:47 (Sona) and emailed 9:51 'vehicle release form'.\n12/24/2026 09:03 AM CST sweep: NEW CAR. Jotform Authorization Form 251521536582153 dated 12/23/2026 (received 12/23 5:31 PM CST, signature PNG attached): Syed Ali, 16043 Belleshire Lane, Houston TX 77084, (713) 530-7804, stayyabali@gmail.com, 2018 Acura MDX, VIN 5J8YD3H33JL004584 (17 chars, check digit valid, pos 10 J = 2018 — matches). No Vehicle Intake Form, no photos, no carrier info on the form.\n12/24/2026 09:00 AM CST — State Farm 'Corey' (844) 292-8615 ext. 34362 → Sona (Quo AC7ab53539a09e…, 101 s): 'verify the vehicle's at the shop'; claim read as '531C 1T 750' (likely 53-1C1T-750 — confirm); 2018 Acura MDX; regarding a RELEASE; email statefarmclaims@statefarm.com; asked to speak with a representative — Sona promised the owner's callback today. Car file cars/2018-MDX-004584.md.",
+   "owner": "Syed Ali — (713) 530-7804 — stayyabali@gmail.com — 16043 Belleshire Lane, Houston, TX 77084",
+   "rate": 110,
+   "ro": "RO-20261223-001",
+   "status": "Total Loss",
+   "through": "",
+   "updated": "2026-12-24T13:03:00-06:00",
+   "vin": "5J8YD3H33JL004584",
+   "year": "2018",
+   "id": "5J8YD3H33JL004584",
+   "version": 4,
+   "updatedAt": "2026-12-24T19:04:35.902563Z"
+  },
+  {
    "adjuster": "",
    "bal": 0,
    "carrier": "",
@@ -635,107 +745,20 @@
    },
    "make": "Cadillac",
    "model": "XT6",
-   "next": "Send INV-20261214-001 R7 $4,770.08 to statefarmclaims@statefarm.com, cc AshlandReleaseCenter@IAAI.com (IAA stock 46941817). Call Zackery Stephen back (713) 281-3586 - he called 12/23 4:42 PM about the figure State Farm keeps getting.",
-   "notes": "12/23/2026 09:03 AM CST sweep (first run since 12/14): FULL VIN 1GYKPAR48SZ133064 from IAA (check digit valid, 2025). IAA stock 46941817 assigned 12/21 — IAA email 12/22 10:26 AM CST (Sheila Molina, cc Ashland Release Center) asks for the charges breakdown: daily rate / tax rate / start date / total — UNANSWERED; Sheila also called Sona 12/22 10:23 AM. HTX's revised charges $4,660.08 went to statefarmclaims@statefarm.com 12/22 07:36 PM CST only (Tow 734.50, Preservation 295, Pre-Scan 185, Tear-Down 350, Admin 395, Clean-Up 200, P&H 21 × 110 = 2,310 (12/01–12/21), Blueprint / Lot / Tarp waived, tax 190.58). Quo confirms State Farm 'Janie' (281) 382-3914 inspected on site 12/14 ~11 AM.\n12/08 9:45 AM Vehicle Intake Record PDF built (4 pages, P-1 to P-7 from the 7 photos on this row). Mileage 81,689 (P-7), Black, 350T badge, rear impact. Missing photos: RF corner, VIN plate, license plate, interior, labels. Nothing uploaded to State Farm yet.\n12/08 9:00 AM State Farm REMINDER (no-reply@xactware.com): same request, same link; nothing received yet.\n12/07 8:59 AM State Farm assignment (no-reply@xactware.com): claim 53-0Z1Z-47302, 2025 Cadillac XT6, owner 'Shapha Stephens'; photo + estimate upload via ClaimXperience; expires in three business days (Thu 12/10). State Farm Claims (855) 341-8184.\n12/03 12:40 PM State Farm 'Diane' (844) 933-0892 → Adam: 2025 Cadillac XT6 towed to HTX; assignment for inspection at HTX being set up.\n12/02 10:08 AM Vehicle Intake Form (Jotform 6720368620415697412) dated 12/02: Zackery Stephen, (713) 281-3586, 'Cadillac', VIN 'Sz133064'. No carrier / claim / photos.\nAuthorization Form signed 12/01/2026 (Jotform 6719162305415848130). zstephit@gmail.com. 29850 Longleaf Grove Ln, Fulshear TX 77441. Car file cars/TBD-Cadillac-Stephen.md.",
+   "next": "Wait for IAA / State Farm approval of $4,770.08 (R7 went to IAA 12/23 10:15 PM; IAA 'Anna' said 12/23 she must get State Farm's approval). Call Zackery Stephen back (713) 281-3586 — his 12/23 4:42 PM callback is still unreturned on the Quo record. State Farm itself still has only the $4,660.08 email of 12/22 — send R7 to statefarmclaims@statefarm.com if the $4,770.08 is to stand with them.",
+   "notes": "12/24/2026 09:03 AM CST sweep: HTX SENT INV-20261214-001 R7 $4,770.08 through 12/23 (22 days) 12/23 10:15 PM CST — 'Please see attached' — reply on IAA's 'Stock#: 46941817 Claim#: 530Z1Z473' thread to sheilaann.molina@iaai.com, cc AshlandReleaseCenter@IAAI.com (that Molina address bounced on the Malibu file; no bounce in the mailbox as of 9:03 AM). PDF verified: non-taxable $2,150.43 (Tow 734.50, Preservation 295, Pre-Scan 185, Tear-Down 350, Admin 395, Clean-Up 200, Courtesy Reduction −9.07; Car Cover / Blueprint / Lot Fee waived) + P&H 22 × 110 = 2,420.00 + tax 199.65 = $4,770.08; $119.08/day after 12/23; closed 12/24–12/25; cash or card, no checks. IAA's 12/22 charges request is now answered. Not sent to State Farm. No reply from IAA / State Farm; Zackery's callback not returned (Quo).\n12/23/2026 09:03 AM CST sweep (first run since 12/14): FULL VIN 1GYKPAR48SZ133064 from IAA (check digit valid, 2025). IAA stock 46941817 assigned 12/21 — IAA email 12/22 10:26 AM CST (Sheila Molina, cc Ashland Release Center) asks for the charges breakdown: daily rate / tax rate / start date / total — UNANSWERED; Sheila also called Sona 12/22 10:23 AM. HTX's revised charges $4,660.08 went to statefarmclaims@statefarm.com 12/22 07:36 PM CST only (Tow 734.50, Preservation 295, Pre-Scan 185, Tear-Down 350, Admin 395, Clean-Up 200, P&H 21 × 110 = 2,310 (12/01–12/21), Blueprint / Lot / Tarp waived, tax 190.58). Quo confirms State Farm 'Janie' (281) 382-3914 inspected on site 12/14 ~11 AM.\n12/08 9:45 AM Vehicle Intake Record PDF built (4 pages, P-1 to P-7 from the 7 photos on this row). Mileage 81,689 (P-7), Black, 350T badge, rear impact. Missing photos: RF corner, VIN plate, license plate, interior, labels. Nothing uploaded to State Farm yet.\n12/08 9:00 AM State Farm REMINDER (no-reply@xactware.com): same request, same link; nothing received yet.\n12/07 8:59 AM State Farm assignment (no-reply@xactware.com): claim 53-0Z1Z-47302, 2025 Cadillac XT6, owner 'Shapha Stephens'; photo + estimate upload via ClaimXperience; expires in three business days (Thu 12/10). State Farm Claims (855) 341-8184.\n12/03 12:40 PM State Farm 'Diane' (844) 933-0892 → Adam: 2025 Cadillac XT6 towed to HTX; assignment for inspection at HTX being set up.\n12/02 10:08 AM Vehicle Intake Form (Jotform 6720368620415697412) dated 12/02: Zackery Stephen, (713) 281-3586, 'Cadillac', VIN 'Sz133064'. No carrier / claim / photos.\nAuthorization Form signed 12/01/2026 (Jotform 6719162305415848130). zstephit@gmail.com. 29850 Longleaf Grove Ln, Fulshear TX 77441. Car file cars/TBD-Cadillac-Stephen.md.",
    "owner": "Zackery Stephen — (713) 281-3586",
    "rate": 110,
    "ro": "RO-20261201-001",
    "status": "Awaiting Pickup",
    "stop": "2026-12-23",
    "through": "2026-12-23",
-   "updated": "2026-12-23T22:20:00-06:00",
+   "updated": "2026-12-24T09:03:00-06:00",
    "vin": "1GYKPAR48SZ133064",
    "year": "2025",
    "id": "Cadillac-Stephen-in20261201",
-   "version": 24,
-   "updatedAt": "2026-12-24T04:13:05.357522Z"
-  },
-  {
-   "adjuster": "Timothy Gammon (704) 972-3221, fax (866) 447-4293, claims@claims.allstate.com (Conversation IDs FR369f2ffb1c014f charges; FR6a1465859efe42 Storage Team request 12/11; FRfe4f1cb85a1449 $3,750 confirmation request 12/23)",
-   "bal": 4500,
-   "carrier": "Allstate — Copart lot 81900586",
-   "claim": "0845745751",
-   "date": "2026-12-03",
-   "due": "OWNER 12/23 10:20 PM: CAR IS STILL ON THE LOT. FIGURE IS $4,500.00 (INV-20261208-003 R5: itemized $5,405.08 through 12/23 less $905.08 reduction). Cash $4,500.00; card +5% = $4,725.00; no checks. Allstate claims $3,750 was agreed 12/21 - it was not (Adam countered $3,750, Gammon said he would check, no callback). Quote $4,500.00 only - not $4,200, not $3,750.",
-   "fees": {
-    "adj": 0,
-    "cardPct": 0,
-    "flat": "",
-    "intake": "2026-12-03",
-    "lines": [
-     {
-      "a": 734.5,
-      "n": "Tow",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 295,
-      "n": "Preservation",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 175,
-      "n": "Car Cover / Tarp",
-      "on": false,
-      "t": 1
-     },
-     {
-      "a": 185,
-      "n": "Pre-Scan",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 550,
-      "n": "Tear-Down",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Blueprint",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 395,
-      "n": "Admin",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 200,
-      "n": "Clean-Up",
-      "on": true,
-      "t": 0
-     },
-     {
-      "a": 150,
-      "n": "Lot Fee",
-      "on": true,
-      "t": 0
-     }
-    ],
-    "rate": 110,
-    "through": "2026-12-18"
-   },
-   "make": "Mitsubishi",
-   "model": "Mirage G4",
-   "next": "Send INV-20261208-003 R5 $4,500.00 and the reply to Timothy Gammon on 'Allstate claim: 000845745751' (Conversation ID FRfe4f1cb85a1449; Darlene Reyes is copied). Then wait for Allstate to approve and Copart to schedule pickup.",
-   "notes": "12/23/2026 12:03 PM CST sweep: Allstate Gammon email 11:21 AM 'Allstate claim: 000845745751' to DARLINK1126@GMAIL.COM cc service@ (FRfe4f1cb85a1449): recorded 12/21 12:24 PM call — 'mutually agreed' $3,750; Copart at pickup told $4,200, pickup halted; asks Adam to confirm $3,750 will be honored so the car can be released. Conflicts with the owner's 12/22 'picked up at $3,500' account and the Quo record (no acceptance on the call). No reply sent. Quo 9 AM–12 PM: nothing on this car.\n12/23/2026 09:03 AM CST sweep (first run since 12/14): Logged — 12/15 09:27 AM owner-side caller (713) 410-2057 came to sign the release and pick up his plates (white Mirage G4); 12/16 Copart text form + 'Alicia' virtual agent ×2 + desk call (Sona sent them to email); 12/16 11:11 AM Copart Call For Release email (Der Meei Lee, lot 81900586, VIN ML32FUFJXNHF09476); 12/17 Copart 'Colton' → Jasmine (no verbal yet) and Jasmine's 1:29 PM callback confirming verbal release. Nothing new from Allstate / Copart since the 12/18 release reply; amount collected 12/21 still not on file.\n12/15/2026 — INV-20261208-003 R3 built: $4,452.48 thru 12/15 (13 d × $110 = $1,430.00 T; tax $117.98; non-taxable $2,904.50), with a support-for-charges page. Not sent. Still missing for Allstate: signed authorization, tow bill, pre-scan. Reply drafted in chat.\n12/12 9:02 AM sweep: Allstate's 12/11 information request logged; none of the four items on file; thru 12/12 $4,095.25 computed in code.\n12/11 9:56 PM Allstate (Timothy Gammon) 'Allstate claim: 000845745751': Storage Team needs signed repair authorization, tow bill, pre-scan copy, support for charges. Conversation ID FR6a1465859efe42.\n12/08 11:11 AM HTX → claims@claims.allstate.com: INV-20261208-003 R2 $3,618.95 thru 12/08 attached ('See attached').\n12/08 Owner: total loss, invoice. Row and car file cars/2022-MirageG4-Reyes.md opened; no forms, VIN or photos on file. R1 $3,808.39 → R2 $3,618.95 (no tarp).\n12/07 4:55 PM Allstate 'Email for charges' — Timothy Gammon. Virtual Assist done 12/07 (Tim (704) 972-3221; 'Vasudha' (234) 269-3091).\n12/03 1:03 PM Allstate Virtual Assist email: claim 000845745751, DARLENE REYES, 2022 Mitsubishi Mirage G4.",
-   "owner": "Darlene Reyes — phone TBD — DARLINK1126@GMAIL.COM",
-   "rate": 110,
-   "ro": "RO-20261203-001",
-   "status": "Awaiting Pickup",
-   "through": "2026-12-23",
-   "updated": "2026-12-23T22:25:00-06:00",
-   "vin": "ML32FUFJXNHF09476",
-   "year": "2022",
-   "id": "MirageG4-2022-Reyes",
-   "version": 14,
-   "updatedAt": "2026-12-24T04:17:33.305014Z"
+   "version": 25,
+   "updatedAt": "2026-12-24T15:07:46.130919Z"
   },
   {
    "adjuster": "",
